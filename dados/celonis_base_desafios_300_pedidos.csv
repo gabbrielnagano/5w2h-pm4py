@@ -1,0 +1,1796 @@
+﻿Case_ID,Atividade,Timestamp
+2001,Criar Pedido,2026-08-29 13:23:00
+2001,Verificar Estoque,2026-08-29 14:36:00
+2001,Aprovar Crédito,2026-08-29 15:11:00
+2001,Emitir Nota Fiscal,2026-08-29 16:10:00
+2002,Criar Pedido,2026-08-12 15:24:00
+2002,Verificar Estoque,2026-08-12 15:37:00
+2002,Aprovar Crédito,2026-08-12 18:01:00
+2002,Emitir Nota Fiscal,2026-08-12 20:22:00
+2002,Emitir Nota Fiscal,2026-08-12 22:47:00
+2002,Enviar para Entrega,2026-08-13 06:06:00
+2002,Pedido Entregue,2026-08-13 21:34:00
+2003,Criar Pedido,2026-09-02 09:49:00
+2003,Verificar Estoque,2026-09-02 10:35:00
+2003,Aprovar Crédito,2026-09-02 12:19:00
+2003,Aprovar Crédito,2026-09-03 13:16:00
+2003,Emitir Nota Fiscal,2026-09-03 14:13:00
+2003,Enviar para Entrega,2026-09-03 16:39:00
+2003,Pedido Entregue,2026-09-05 04:56:00
+2004,Criar Pedido,2026-10-06 15:52:00
+2004,Verificar Estoque,2026-10-06 17:09:00
+2004,Aprovar Crédito,2026-10-14 17:09:00
+2004,Emitir Nota Fiscal,2026-10-14 18:28:00
+2004,Enviar para Entrega,2026-10-15 00:30:00
+2004,Pedido Entregue,2026-10-16 01:55:00
+2005,Criar Pedido,2026-09-25 11:09:00
+2005,Verificar Estoque,2026-09-25 11:47:00
+2005,Aprovar Crédito,2026-09-25 12:26:00
+2005,Emitir Nota Fiscal,2026-09-25 14:50:00
+2005,Enviar para Entrega,2026-09-25 20:52:00
+2005,Pedido Entregue,2026-09-26 17:38:00
+2006,Criar Pedido,2026-08-04 16:22:00
+2006,Verificar Estoque,2026-08-04 17:35:00
+2006,Aprovar Crédito,2026-08-04 19:42:00
+2006,Emitir Nota Fiscal,2026-08-04 21:07:00
+2006,Pedido Cancelado pelo Cliente,2026-08-05 12:14:00
+2007,Criar Pedido,2026-08-04 16:47:00
+2007,Verificar Estoque,2026-08-04 17:55:00
+2007,Aprovar Crédito,2026-08-04 20:41:00
+2007,Emitir Nota Fiscal,2026-08-04 21:39:00
+2007,Enviar para Entrega,2026-08-05 03:51:00
+2007,Pedido Entregue,2026-08-18 03:51:00
+2008,Criar Pedido,2026-08-16 16:06:00
+2008,Verificar Estoque,2026-08-16 16:59:00
+2008,Aprovar Crédito,2026-08-16 19:20:00
+2008,Emitir Nota Fiscal,2026-08-16 20:07:00
+2008,Enviar para Entrega,2026-08-17 03:57:00
+2008,Pedido Entregue,2026-09-01 03:57:00
+2009,Criar Pedido,2026-09-05 17:58:00
+2009,Verificar Estoque,2026-09-05 18:28:00
+2009,Pedido Cancelado pelo Cliente,2026-09-05 19:28:00
+2009,Criar Pedido,2026-09-05 22:48:00
+2009,Verificar Estoque,2026-09-05 23:18:00
+2009,Aprovar Crédito,2026-09-06 00:18:00
+2009,Emitir Nota Fiscal,2026-09-06 01:48:00
+2009,Enviar para Entrega,2026-09-06 03:48:00
+2009,Pedido Entregue,2026-09-06 23:48:00
+2010,Criar Pedido,2026-09-19 12:40:00
+2010,Verificar Estoque,2026-09-19 13:42:00
+2010,Aprovar Crédito,2026-09-19 15:13:00
+2010,Emitir Nota Fiscal,2026-09-19 17:20:00
+2010,Pedido Cancelado pelo Cliente,2026-09-19 21:09:00
+2011,Criar Pedido,2026-08-31 14:05:00
+2011,Verificar Estoque,2026-08-31 15:22:00
+2011,Aprovar Crédito,2026-08-31 16:23:00
+2011,Emitir Nota Fiscal,2026-08-31 18:25:00
+2011,Enviar para Entrega,2026-09-01 01:08:00
+2011,Pedido Entregue,2026-09-02 05:34:00
+2012,Criar Pedido,2026-08-15 17:40:00
+2012,Verificar Estoque,2026-08-15 18:22:00
+2012,Verificar Estoque,2026-08-15 23:18:00
+2012,Aprovar Crédito,2026-08-16 00:15:00
+2012,Emitir Nota Fiscal,2026-08-16 02:24:00
+2012,Enviar para Entrega,2026-08-16 07:22:00
+2012,Pedido Entregue,2026-08-17 18:24:00
+2013,Criar Pedido,2026-09-02 12:42:00
+2013,Verificar Estoque,2026-09-02 14:01:00
+2013,Aprovar Crédito,2026-09-02 15:23:00
+2013,Enviar para Entrega,2026-09-02 17:28:00
+2013,Emitir Nota Fiscal,2026-09-02 21:39:00
+2013,Pedido Entregue,2026-09-04 08:21:00
+2014,Criar Pedido,2026-08-07 09:44:00
+2014,Verificar Estoque,2026-08-07 10:15:00
+2014,Aprovar Crédito,2026-08-07 10:45:00
+2014,Emitir Nota Fiscal,2026-08-07 12:33:00
+2014,Pedido Cancelado pelo Cliente,2026-08-07 21:51:00
+2015,Criar Pedido,2026-09-22 12:43:00
+2015,Verificar Estoque,2026-09-22 13:32:00
+2015,Aprovar Crédito,2026-09-22 14:44:00
+2015,Emitir Nota Fiscal,2026-09-22 15:15:00
+2015,Enviar para Entrega,2026-09-22 17:54:00
+2015,Pedido Entregue,2026-09-23 12:54:00
+2016,Criar Pedido,2026-08-10 12:35:00
+2016,Verificar Estoque,2026-08-10 13:42:00
+2016,Aprovar Crédito,2026-08-10 16:11:00
+2016,Emitir Nota Fiscal,2026-08-10 18:31:00
+2016,Preparar para Envio,2026-08-16 18:31:00
+2016,Enviar para Entrega,2026-08-16 22:15:00
+2016,Pedido Entregue,2026-08-18 12:00:00
+2017,Criar Pedido,2026-08-15 15:25:00
+2017,Verificar Estoque,2026-08-15 16:10:00
+2017,Aprovar Crédito,2026-08-15 17:24:00
+2017,Emitir Nota Fiscal,2026-08-15 19:39:00
+2017,Enviar para Entrega,2026-08-15 23:37:00
+2017,Pedido Entregue,2026-08-17 14:05:00
+2018,Criar Pedido,2026-08-11 08:18:00
+2018,Verificar Estoque,2026-08-11 08:53:00
+2018,Aprovar Crédito,2026-08-11 10:54:00
+2019,Criar Pedido,2026-08-28 17:14:00
+2019,Verificar Estoque,2026-08-28 17:25:00
+2019,Verificar Estoque,2026-08-29 00:24:00
+2019,Aprovar Crédito,2026-08-29 00:55:00
+2019,Emitir Nota Fiscal,2026-08-29 02:05:00
+2019,Enviar para Entrega,2026-08-29 06:18:00
+2019,Pedido Entregue,2026-08-30 22:20:00
+2020,Criar Pedido,2026-08-27 11:06:00
+2020,Aprovar Crédito,2026-08-27 13:02:00
+2020,Emitir Nota Fiscal,2026-08-27 14:04:00
+2020,Enviar para Entrega,2026-08-27 19:25:00
+2020,Pedido Entregue,2026-08-28 10:43:00
+2021,Criar Pedido,2026-08-29 09:58:00
+2021,Verificar Estoque,2026-08-29 11:09:00
+2021,Aprovar Crédito,2026-08-29 12:22:00
+2021,Enviar para Entrega,2026-08-29 13:37:00
+2021,Emitir Nota Fiscal,2026-08-29 18:52:00
+2021,Pedido Entregue,2026-08-30 18:58:00
+2022,Criar Pedido,2026-09-15 11:25:00
+2022,Verificar Estoque,2026-09-15 11:59:00
+2022,Aprovar Crédito,2026-09-15 14:50:00
+2022,Emitir Nota Fiscal,2026-09-15 16:32:00
+2022,Enviar para Entrega,2026-09-15 18:36:00
+2022,Pedido Entregue,2026-09-30 18:36:00
+2023,Criar Pedido,2026-09-03 08:31:00
+2023,Verificar Estoque,2026-09-03 08:41:00
+2023,Aprovar Crédito,2026-09-03 09:49:00
+2023,Emitir Nota Fiscal,2026-09-03 11:53:00
+2023,Enviar para Entrega,2026-09-03 13:37:00
+2023,Pedido Entregue,2026-09-04 05:53:00
+2024,Criar Pedido,2026-09-12 12:24:00
+2024,Verificar Estoque,2026-09-12 12:35:00
+2024,Aprovar Crédito,2026-09-17 12:35:00
+2024,Emitir Nota Fiscal,2026-09-17 13:27:00
+2024,Enviar para Entrega,2026-09-17 15:10:00
+2024,Pedido Entregue,2026-09-18 18:23:00
+2025,Criar Pedido,2026-08-05 10:51:00
+2025,Aprovar Crédito,2026-08-05 13:48:00
+2025,Emitir Nota Fiscal,2026-08-05 14:51:00
+2025,Enviar para Entrega,2026-08-05 20:12:00
+2025,Pedido Entregue,2026-08-07 04:49:00
+2026,Criar Pedido,2026-08-10 10:15:00
+2026,Aprovar Crédito,2026-08-10 12:44:00
+2026,Emitir Nota Fiscal,2026-08-10 14:37:00
+2026,Enviar para Entrega,2026-08-10 16:31:00
+2026,Pedido Entregue,2026-08-11 23:33:00
+2027,Criar Pedido,2026-09-22 08:04:00
+2027,Verificar Estoque,2026-09-22 08:42:00
+2027,Verificar Estoque,2026-09-22 18:08:00
+2027,Aprovar Crédito,2026-09-22 20:40:00
+2027,Emitir Nota Fiscal,2026-09-22 21:41:00
+2027,Enviar para Entrega,2026-09-23 01:40:00
+2027,Pedido Entregue,2026-09-24 10:31:00
+2028,Criar Pedido,2026-08-08 15:19:00
+2028,Verificar Estoque,2026-08-08 15:59:00
+2028,Verificar Estoque,2026-08-10 18:10:00
+2028,Pedido Cancelado pelo Cliente,2026-08-10 19:50:00
+2029,Criar Pedido,2026-09-28 14:48:00
+2029,Verificar Estoque,2026-09-28 15:28:00
+2029,Emitir Nota Fiscal,2026-09-28 16:48:00
+2029,Enviar para Entrega,2026-09-28 18:28:00
+2029,Aprovar Crédito,2026-09-28 20:28:00
+2029,Pedido Entregue,2026-09-29 19:48:00
+2030,Criar Pedido,2026-09-02 08:59:00
+2030,Verificar Estoque,2026-09-02 09:39:00
+2030,Verificar Estoque,2026-09-03 22:14:00
+2030,Pedido Cancelado pelo Cliente,2026-09-03 23:54:00
+2031,Criar Pedido,2026-09-24 14:03:00
+2031,Verificar Estoque,2026-09-24 15:22:00
+2031,Aprovar Crédito,2026-09-24 16:54:00
+2031,Emitir Nota Fiscal,2026-09-24 17:24:00
+2031,Enviar para Entrega,2026-09-24 23:01:00
+2031,Pedido Entregue,2026-09-26 12:35:00
+2032,Criar Pedido,2026-08-15 10:02:00
+2032,Verificar Estoque,2026-08-15 10:36:00
+2032,Aprovar Crédito,2026-08-25 10:36:00
+2032,Emitir Nota Fiscal,2026-08-25 12:04:00
+2032,Enviar para Entrega,2026-08-25 14:39:00
+2032,Pedido Entregue,2026-08-26 10:13:00
+2033,Criar Pedido,2026-10-07 11:53:00
+2033,Verificar Estoque,2026-10-07 12:33:00
+2033,Verificar Estoque,2026-10-08 19:40:00
+2033,Pedido Cancelado pelo Cliente,2026-10-08 21:20:00
+2034,Criar Pedido,2026-09-26 11:16:00
+2034,Verificar Estoque,2026-09-26 12:34:00
+2034,Aprovar Crédito,2026-09-26 14:37:00
+2034,Emitir Nota Fiscal,2026-09-26 16:26:00
+2034,Enviar para Entrega,2026-09-26 20:20:00
+2034,Pedido Entregue,2026-09-27 19:52:00
+2035,Criar Pedido,2026-10-06 10:51:00
+2035,Verificar Estoque,2026-10-06 12:10:00
+2035,Aprovar Crédito,2026-10-06 13:12:00
+2035,Emitir Nota Fiscal,2026-10-06 13:59:00
+2035,Enviar para Entrega,2026-10-06 17:47:00
+2035,Pedido Entregue,2026-10-21 17:47:00
+2036,Criar Pedido,2026-08-23 17:01:00
+2036,Verificar Estoque,2026-08-23 17:31:00
+2036,Pedido Cancelado pelo Cliente,2026-08-23 18:31:00
+2036,Criar Pedido,2026-08-23 21:51:00
+2036,Verificar Estoque,2026-08-23 22:21:00
+2036,Aprovar Crédito,2026-08-23 23:21:00
+2036,Emitir Nota Fiscal,2026-08-24 00:51:00
+2036,Enviar para Entrega,2026-08-24 02:51:00
+2036,Pedido Entregue,2026-08-24 22:51:00
+2037,Criar Pedido,2026-09-04 12:02:00
+2037,Verificar Estoque,2026-09-04 12:42:00
+2037,Verificar Estoque,2026-09-05 14:05:00
+2037,Pedido Cancelado pelo Cliente,2026-09-05 15:45:00
+2038,Criar Pedido,2026-08-05 09:08:00
+2038,Verificar Estoque,2026-08-05 09:48:00
+2038,Verificar Estoque,2026-08-08 16:04:00
+2038,Pedido Cancelado pelo Cliente,2026-08-08 17:44:00
+2039,Criar Pedido,2026-09-29 14:13:00
+2039,Verificar Estoque,2026-09-29 14:35:00
+2039,Aprovar Crédito,2026-09-29 15:07:00
+2039,Emitir Nota Fiscal,2026-09-29 17:12:00
+2039,Emitir Nota Fiscal,2026-09-29 18:06:00
+2039,Enviar para Entrega,2026-09-29 23:23:00
+2039,Pedido Entregue,2026-09-30 14:15:00
+2040,Criar Pedido,2026-09-17 13:55:00
+2040,Verificar Estoque,2026-09-17 14:52:00
+2040,Aprovar Crédito,2026-09-17 17:48:00
+2040,Emitir Nota Fiscal,2026-09-17 18:45:00
+2041,Criar Pedido,2026-08-19 12:55:00
+2041,Verificar Estoque,2026-08-19 13:25:00
+2041,Pedido Cancelado pelo Cliente,2026-08-19 14:25:00
+2041,Criar Pedido,2026-08-19 17:45:00
+2041,Verificar Estoque,2026-08-19 18:15:00
+2041,Aprovar Crédito,2026-08-19 19:15:00
+2041,Emitir Nota Fiscal,2026-08-19 20:45:00
+2041,Enviar para Entrega,2026-08-19 22:45:00
+2041,Pedido Entregue,2026-08-20 18:45:00
+2042,Criar Pedido,2026-09-04 12:45:00
+2042,Verificar Estoque,2026-09-04 13:25:00
+2042,Emitir Nota Fiscal,2026-09-04 14:45:00
+2042,Enviar para Entrega,2026-09-04 16:25:00
+2042,Aprovar Crédito,2026-09-04 18:25:00
+2042,Pedido Entregue,2026-09-05 17:45:00
+2043,Criar Pedido,2026-09-06 11:01:00
+2043,Verificar Estoque,2026-09-06 12:00:00
+2043,Emitir Nota Fiscal,2026-09-06 13:57:00
+2043,Aprovar Crédito,2026-09-06 15:13:00
+2043,Enviar para Entrega,2026-09-06 19:01:00
+2043,Pedido Entregue,2026-09-07 17:17:00
+2044,Criar Pedido,2026-09-03 17:19:00
+2044,Verificar Estoque,2026-09-03 17:37:00
+2045,Criar Pedido,2026-08-28 17:07:00
+2045,Verificar Estoque,2026-08-28 17:27:00
+2045,Aprovar Crédito,2026-08-28 18:15:00
+2045,Enviar para Entrega,2026-08-28 20:30:00
+2045,Emitir Nota Fiscal,2026-08-28 22:04:00
+2045,Pedido Entregue,2026-08-30 10:25:00
+2046,Criar Pedido,2026-08-06 13:03:00
+2046,Verificar Estoque,2026-08-06 13:53:00
+2046,Aprovar Crédito,2026-08-12 13:53:00
+2046,Emitir Nota Fiscal,2026-08-12 14:42:00
+2046,Enviar para Entrega,2026-08-12 22:30:00
+2046,Pedido Entregue,2026-08-13 15:05:00
+2047,Criar Pedido,2026-09-26 13:15:00
+2047,Verificar Estoque,2026-09-26 14:31:00
+2047,Aprovar Crédito,2026-09-26 15:54:00
+2047,Emitir Nota Fiscal,2026-09-26 17:16:00
+2047,Pedido Cancelado pelo Cliente,2026-09-27 01:20:00
+2048,Criar Pedido,2026-08-19 14:12:00
+2048,Verificar Estoque,2026-08-19 15:21:00
+2048,Aprovar Crédito,2026-08-19 17:46:00
+2048,Emitir Nota Fiscal,2026-08-19 18:27:00
+2048,Enviar para Entrega,2026-08-20 01:34:00
+2048,Pedido Entregue,2026-09-01 01:34:00
+2049,Criar Pedido,2026-09-22 08:17:00
+2049,Verificar Estoque,2026-09-22 08:47:00
+2049,Pedido Cancelado pelo Cliente,2026-09-22 09:47:00
+2049,Criar Pedido,2026-09-22 13:07:00
+2049,Verificar Estoque,2026-09-22 13:37:00
+2049,Aprovar Crédito,2026-09-22 14:37:00
+2049,Emitir Nota Fiscal,2026-09-22 16:07:00
+2049,Enviar para Entrega,2026-09-22 18:07:00
+2049,Pedido Entregue,2026-09-23 14:07:00
+2050,Criar Pedido,2026-08-05 14:35:00
+2050,Verificar Estoque,2026-08-05 15:44:00
+2050,Aprovar Crédito,2026-08-05 17:11:00
+2050,Emitir Nota Fiscal,2026-08-05 18:36:00
+2050,Enviar para Entrega,2026-08-06 01:51:00
+2050,Pedido Entregue,2026-08-07 07:15:00
+2051,Criar Pedido,2026-08-14 11:36:00
+2051,Verificar Estoque,2026-08-14 12:16:00
+2051,Verificar Estoque,2026-08-15 13:23:00
+2051,Pedido Cancelado pelo Cliente,2026-08-15 15:03:00
+2052,Criar Pedido,2026-10-04 08:39:00
+2052,Verificar Estoque,2026-10-04 09:01:00
+2052,Aprovar Crédito,2026-10-04 10:38:00
+2052,Emitir Nota Fiscal,2026-10-04 11:58:00
+2052,Enviar para Entrega,2026-10-04 15:40:00
+2052,Pedido Entregue,2026-10-05 02:48:00
+2053,Criar Pedido,2026-09-04 15:43:00
+2053,Verificar Estoque,2026-09-04 16:13:00
+2053,Aprovar Crédito,2026-09-04 18:15:00
+2053,Emitir Nota Fiscal,2026-09-04 19:59:00
+2054,Criar Pedido,2026-09-06 10:21:00
+2054,Verificar Estoque,2026-09-06 11:41:00
+2055,Criar Pedido,2026-08-12 14:15:00
+2055,Verificar Estoque,2026-08-12 14:45:00
+2055,Pedido Cancelado pelo Cliente,2026-08-12 15:45:00
+2055,Criar Pedido,2026-08-12 19:05:00
+2055,Verificar Estoque,2026-08-12 19:35:00
+2055,Aprovar Crédito,2026-08-12 20:35:00
+2055,Emitir Nota Fiscal,2026-08-12 22:05:00
+2055,Enviar para Entrega,2026-08-13 00:05:00
+2055,Pedido Entregue,2026-08-13 20:05:00
+2056,Criar Pedido,2026-09-10 14:46:00
+2056,Verificar Estoque,2026-09-10 15:42:00
+2056,Aprovar Crédito,2026-09-10 18:21:00
+2056,Enviar para Entrega,2026-09-10 19:01:00
+2056,Emitir Nota Fiscal,2026-09-11 00:15:00
+2056,Pedido Entregue,2026-09-11 16:03:00
+2057,Criar Pedido,2026-09-10 13:08:00
+2057,Verificar Estoque,2026-09-10 13:51:00
+2057,Aprovar Crédito,2026-09-10 15:48:00
+2057,Emitir Nota Fiscal,2026-09-10 16:44:00
+2057,Enviar para Entrega,2026-09-10 20:50:00
+2057,Pedido Entregue,2026-09-11 09:15:00
+2058,Criar Pedido,2026-08-07 15:21:00
+2058,Verificar Estoque,2026-08-07 16:40:00
+2058,Aprovar Crédito,2026-08-07 17:13:00
+2058,Emitir Nota Fiscal,2026-08-07 19:32:00
+2058,Enviar para Entrega,2026-08-08 00:52:00
+2058,Pedido Entregue,2026-08-09 10:28:00
+2059,Criar Pedido,2026-08-27 09:39:00
+2059,Verificar Estoque,2026-08-27 09:58:00
+2059,Verificar Estoque,2026-08-27 21:09:00
+2059,Aprovar Crédito,2026-08-27 22:01:00
+2059,Emitir Nota Fiscal,2026-08-27 22:31:00
+2059,Enviar para Entrega,2026-08-28 03:22:00
+2059,Pedido Entregue,2026-08-29 20:10:00
+2060,Criar Pedido,2026-10-03 17:12:00
+2060,Verificar Estoque,2026-10-03 17:49:00
+2060,Emitir Nota Fiscal,2026-10-03 19:29:00
+2060,Aprovar Crédito,2026-10-03 21:00:00
+2060,Enviar para Entrega,2026-10-04 02:56:00
+2060,Pedido Entregue,2026-10-05 03:09:00
+2061,Criar Pedido,2026-08-23 09:38:00
+2061,Verificar Estoque,2026-08-23 10:05:00
+2061,Emitir Nota Fiscal,2026-08-23 10:48:00
+2061,Aprovar Crédito,2026-08-23 13:14:00
+2061,Enviar para Entrega,2026-08-23 18:20:00
+2061,Pedido Entregue,2026-08-24 09:25:00
+2062,Criar Pedido,2026-08-27 16:56:00
+2062,Verificar Estoque,2026-08-27 17:28:00
+2062,Aprovar Crédito,2026-08-27 18:20:00
+2062,Emitir Nota Fiscal,2026-08-27 20:08:00
+2062,Preparar para Envio,2026-09-02 20:08:00
+2062,Enviar para Entrega,2026-09-02 22:07:00
+2062,Pedido Entregue,2026-09-04 15:24:00
+2063,Criar Pedido,2026-09-13 15:49:00
+2063,Verificar Estoque,2026-09-13 16:06:00
+2063,Aprovar Crédito,2026-09-13 18:21:00
+2063,Emitir Nota Fiscal,2026-09-13 19:39:00
+2063,Emitir Nota Fiscal,2026-09-13 20:55:00
+2063,Enviar para Entrega,2026-09-14 02:46:00
+2063,Pedido Entregue,2026-09-15 02:52:00
+2064,Criar Pedido,2026-10-03 10:57:00
+2064,Verificar Estoque,2026-10-03 11:23:00
+2064,Aprovar Crédito,2026-10-03 12:56:00
+2064,Emitir Nota Fiscal,2026-10-03 14:25:00
+2064,Enviar para Entrega,2026-10-03 21:30:00
+2064,Pedido Entregue,2026-10-10 21:30:00
+2065,Criar Pedido,2026-09-14 17:30:00
+2065,Verificar Estoque,2026-09-14 17:41:00
+2065,Aprovar Crédito,2026-09-14 18:38:00
+2066,Criar Pedido,2026-08-23 09:40:00
+2066,Verificar Estoque,2026-08-23 10:06:00
+2066,Aprovar Crédito,2026-08-23 11:35:00
+2066,Emitir Nota Fiscal,2026-08-23 13:09:00
+2066,Pedido Cancelado pelo Cliente,2026-08-24 00:13:00
+2067,Criar Pedido,2026-08-22 10:36:00
+2067,Aprovar Crédito,2026-08-22 13:22:00
+2067,Emitir Nota Fiscal,2026-08-22 14:28:00
+2067,Enviar para Entrega,2026-08-22 19:32:00
+2067,Pedido Entregue,2026-08-23 05:54:00
+2068,Criar Pedido,2026-08-13 13:40:00
+2068,Verificar Estoque,2026-08-13 14:33:00
+2068,Aprovar Crédito,2026-08-13 16:36:00
+2068,Emitir Nota Fiscal,2026-08-13 18:17:00
+2068,Emitir Nota Fiscal,2026-08-13 19:42:00
+2068,Enviar para Entrega,2026-08-14 02:56:00
+2068,Pedido Entregue,2026-08-15 12:08:00
+2069,Criar Pedido,2026-08-26 10:56:00
+2069,Verificar Estoque,2026-08-26 12:06:00
+2070,Criar Pedido,2026-10-05 14:57:00
+2070,Verificar Estoque,2026-10-05 15:58:00
+2070,Verificar Estoque,2026-10-06 00:34:00
+2070,Aprovar Crédito,2026-10-06 01:19:00
+2070,Emitir Nota Fiscal,2026-10-06 02:14:00
+2070,Enviar para Entrega,2026-10-06 07:08:00
+2070,Pedido Entregue,2026-10-08 00:28:00
+2071,Criar Pedido,2026-09-04 11:09:00
+2071,Verificar Estoque,2026-09-04 11:40:00
+2071,Verificar Estoque,2026-09-04 20:45:00
+2071,Aprovar Crédito,2026-09-04 21:58:00
+2071,Emitir Nota Fiscal,2026-09-04 23:08:00
+2071,Enviar para Entrega,2026-09-05 01:43:00
+2071,Pedido Entregue,2026-09-06 16:40:00
+2072,Criar Pedido,2026-10-05 12:26:00
+2072,Verificar Estoque,2026-10-05 13:25:00
+2072,Aprovar Crédito,2026-10-05 14:45:00
+2072,Emitir Nota Fiscal,2026-10-05 17:04:00
+2072,Enviar para Entrega,2026-10-05 21:03:00
+2072,Pedido Entregue,2026-10-07 06:35:00
+2073,Criar Pedido,2026-08-10 17:05:00
+2073,Verificar Estoque,2026-08-10 17:24:00
+2073,Aprovar Crédito,2026-08-10 20:17:00
+2073,Emitir Nota Fiscal,2026-08-10 22:11:00
+2073,Enviar para Entrega,2026-08-11 04:14:00
+2073,Pedido Entregue,2026-08-27 04:14:00
+2074,Criar Pedido,2026-08-17 09:36:00
+2074,Verificar Estoque,2026-08-17 10:06:00
+2074,Pedido Cancelado pelo Cliente,2026-08-17 11:06:00
+2074,Criar Pedido,2026-08-17 14:26:00
+2074,Verificar Estoque,2026-08-17 14:56:00
+2074,Aprovar Crédito,2026-08-17 15:56:00
+2074,Emitir Nota Fiscal,2026-08-17 17:26:00
+2074,Enviar para Entrega,2026-08-17 19:26:00
+2074,Pedido Entregue,2026-08-18 15:26:00
+2075,Criar Pedido,2026-09-22 13:47:00
+2075,Verificar Estoque,2026-09-22 14:15:00
+2075,Aprovar Crédito,2026-09-22 15:02:00
+2075,Emitir Nota Fiscal,2026-09-22 15:56:00
+2075,Preparar para Envio,2026-09-30 15:56:00
+2075,Enviar para Entrega,2026-09-30 19:10:00
+2075,Pedido Entregue,2026-10-01 10:51:00
+2076,Criar Pedido,2026-08-21 12:23:00
+2076,Verificar Estoque,2026-08-21 13:06:00
+2076,Aprovar Crédito,2026-08-21 14:49:00
+2076,Emitir Nota Fiscal,2026-08-21 16:58:00
+2076,Enviar para Entrega,2026-08-21 22:15:00
+2076,Pedido Entregue,2026-08-28 22:15:00
+2077,Criar Pedido,2026-09-26 15:10:00
+2077,Verificar Estoque,2026-09-26 15:59:00
+2077,Emitir Nota Fiscal,2026-09-26 18:40:00
+2077,Aprovar Crédito,2026-09-26 19:49:00
+2077,Enviar para Entrega,2026-09-27 02:58:00
+2077,Pedido Entregue,2026-09-28 15:19:00
+2078,Criar Pedido,2026-08-13 14:18:00
+2078,Verificar Estoque,2026-08-13 14:56:00
+2078,Aprovar Crédito,2026-08-18 14:56:00
+2078,Emitir Nota Fiscal,2026-08-18 16:12:00
+2078,Enviar para Entrega,2026-08-18 19:06:00
+2078,Pedido Entregue,2026-08-20 08:07:00
+2079,Criar Pedido,2026-09-28 13:55:00
+2079,Verificar Estoque,2026-09-28 14:24:00
+2079,Aprovar Crédito,2026-09-28 16:47:00
+2079,Aprovar Crédito,2026-09-28 21:04:00
+2079,Emitir Nota Fiscal,2026-09-28 22:37:00
+2079,Enviar para Entrega,2026-09-29 04:52:00
+2079,Pedido Entregue,2026-09-30 02:08:00
+2080,Criar Pedido,2026-09-06 10:42:00
+2080,Verificar Estoque,2026-09-06 10:59:00
+2080,Emitir Nota Fiscal,2026-09-06 11:44:00
+2080,Aprovar Crédito,2026-09-06 12:40:00
+2080,Enviar para Entrega,2026-09-06 14:14:00
+2080,Pedido Entregue,2026-09-07 11:54:00
+2081,Criar Pedido,2026-08-25 13:36:00
+2081,Verificar Estoque,2026-08-25 13:56:00
+2081,Aprovar Crédito,2026-08-25 16:30:00
+2081,Emitir Nota Fiscal,2026-08-25 18:11:00
+2081,Preparar para Envio,2026-08-29 18:11:00
+2081,Enviar para Entrega,2026-08-29 22:56:00
+2081,Pedido Entregue,2026-08-30 11:04:00
+2082,Criar Pedido,2026-08-20 08:32:00
+2082,Verificar Estoque,2026-08-20 09:07:00
+2082,Emitir Nota Fiscal,2026-08-20 11:35:00
+2082,Aprovar Crédito,2026-08-20 12:18:00
+2082,Enviar para Entrega,2026-08-20 19:26:00
+2082,Pedido Entregue,2026-08-21 23:35:00
+2083,Criar Pedido,2026-08-06 11:52:00
+2083,Verificar Estoque,2026-08-06 12:45:00
+2083,Aprovar Crédito,2026-08-06 15:23:00
+2083,Emitir Nota Fiscal,2026-08-06 16:11:00
+2083,Enviar para Entrega,2026-08-07 00:03:00
+2083,Pedido Entregue,2026-08-21 00:03:00
+2084,Criar Pedido,2026-09-05 10:38:00
+2084,Verificar Estoque,2026-09-05 11:18:00
+2084,Verificar Estoque,2026-09-08 06:25:00
+2084,Pedido Cancelado pelo Cliente,2026-09-08 08:05:00
+2085,Criar Pedido,2026-09-23 10:02:00
+2085,Verificar Estoque,2026-09-23 10:50:00
+2085,Aprovar Crédito,2026-09-23 12:17:00
+2085,Emitir Nota Fiscal,2026-09-23 13:46:00
+2085,Enviar para Entrega,2026-09-23 17:50:00
+2085,Pedido Entregue,2026-09-25 07:11:00
+2086,Criar Pedido,2026-08-23 16:10:00
+2086,Verificar Estoque,2026-08-23 17:18:00
+2086,Aprovar Crédito,2026-08-23 18:38:00
+2086,Emitir Nota Fiscal,2026-08-23 20:42:00
+2086,Emitir Nota Fiscal,2026-08-23 23:32:00
+2086,Enviar para Entrega,2026-08-24 05:03:00
+2086,Pedido Entregue,2026-08-24 21:43:00
+2087,Criar Pedido,2026-09-04 08:14:00
+2087,Verificar Estoque,2026-09-04 08:44:00
+2087,Aprovar Crédito,2026-09-04 10:02:00
+2088,Criar Pedido,2026-10-01 14:34:00
+2088,Verificar Estoque,2026-10-01 14:57:00
+2088,Aprovar Crédito,2026-10-01 17:39:00
+2088,Emitir Nota Fiscal,2026-10-01 18:29:00
+2088,Pedido Cancelado pelo Cliente,2026-10-02 09:12:00
+2089,Criar Pedido,2026-08-30 09:15:00
+2089,Verificar Estoque,2026-08-30 10:04:00
+2089,Aprovar Crédito,2026-08-30 10:35:00
+2089,Enviar para Entrega,2026-08-30 11:19:00
+2089,Emitir Nota Fiscal,2026-08-30 17:26:00
+2089,Pedido Entregue,2026-09-01 07:34:00
+2090,Criar Pedido,2026-09-08 08:14:00
+2090,Verificar Estoque,2026-09-08 08:54:00
+2090,Aprovar Crédito,2026-09-08 11:33:00
+2090,Emitir Nota Fiscal,2026-09-08 13:06:00
+2090,Enviar para Entrega,2026-09-08 14:36:00
+2090,Pedido Entregue,2026-09-23 14:36:00
+2091,Criar Pedido,2026-08-17 08:53:00
+2091,Verificar Estoque,2026-08-17 10:03:00
+2091,Aprovar Crédito,2026-08-17 11:13:00
+2091,Emitir Nota Fiscal,2026-08-17 12:51:00
+2091,Pedido Cancelado pelo Cliente,2026-08-18 00:55:00
+2092,Criar Pedido,2026-09-01 14:18:00
+2092,Verificar Estoque,2026-09-01 14:42:00
+2092,Aprovar Crédito,2026-09-01 15:37:00
+2092,Emitir Nota Fiscal,2026-09-01 17:01:00
+2092,Enviar para Entrega,2026-09-01 23:21:00
+2092,Pedido Entregue,2026-09-02 10:31:00
+2093,Criar Pedido,2026-08-14 14:18:00
+2093,Verificar Estoque,2026-08-14 15:33:00
+2093,Aprovar Crédito,2026-08-22 15:33:00
+2093,Emitir Nota Fiscal,2026-08-22 16:48:00
+2093,Enviar para Entrega,2026-08-22 23:03:00
+2093,Pedido Entregue,2026-08-24 08:06:00
+2094,Criar Pedido,2026-09-16 11:57:00
+2094,Verificar Estoque,2026-09-16 12:14:00
+2094,Aprovar Crédito,2026-09-22 12:14:00
+2094,Emitir Nota Fiscal,2026-09-22 13:46:00
+2094,Enviar para Entrega,2026-09-22 17:29:00
+2094,Pedido Entregue,2026-09-23 18:36:00
+2095,Criar Pedido,2026-08-23 15:38:00
+2095,Verificar Estoque,2026-08-23 16:14:00
+2095,Aprovar Crédito,2026-08-23 16:44:00
+2095,Emitir Nota Fiscal,2026-08-23 19:12:00
+2095,Enviar para Entrega,2026-08-23 22:58:00
+2095,Pedido Entregue,2026-09-02 22:58:00
+2096,Criar Pedido,2026-09-07 14:37:00
+2096,Verificar Estoque,2026-09-07 15:07:00
+2096,Aprovar Crédito,2026-09-10 15:07:00
+2096,Emitir Nota Fiscal,2026-09-10 16:31:00
+2096,Enviar para Entrega,2026-09-10 23:09:00
+2096,Pedido Entregue,2026-09-12 02:47:00
+2097,Criar Pedido,2026-08-20 11:30:00
+2097,Verificar Estoque,2026-08-20 12:45:00
+2097,Aprovar Crédito,2026-08-27 12:45:00
+2097,Emitir Nota Fiscal,2026-08-27 14:24:00
+2097,Enviar para Entrega,2026-08-27 18:05:00
+2097,Pedido Entregue,2026-08-28 20:43:00
+2098,Criar Pedido,2026-08-16 16:38:00
+2098,Verificar Estoque,2026-08-16 17:36:00
+2098,Aprovar Crédito,2026-08-16 20:21:00
+2098,Aprovar Crédito,2026-08-17 06:48:00
+2098,Emitir Nota Fiscal,2026-08-17 07:24:00
+2098,Enviar para Entrega,2026-08-17 14:00:00
+2098,Pedido Entregue,2026-08-19 02:10:00
+2099,Criar Pedido,2026-08-27 08:15:00
+2099,Verificar Estoque,2026-08-27 09:13:00
+2099,Aprovar Crédito,2026-08-27 10:23:00
+2099,Emitir Nota Fiscal,2026-08-27 11:34:00
+2099,Pedido Cancelado pelo Cliente,2026-08-27 23:58:00
+2100,Criar Pedido,2026-08-08 15:14:00
+2100,Verificar Estoque,2026-08-08 15:26:00
+2100,Aprovar Crédito,2026-08-08 17:34:00
+2100,Emitir Nota Fiscal,2026-08-08 19:05:00
+2100,Enviar para Entrega,2026-08-08 20:59:00
+2100,Pedido Entregue,2026-08-09 08:28:00
+2101,Criar Pedido,2026-09-25 11:23:00
+2101,Verificar Estoque,2026-09-25 12:26:00
+2101,Verificar Estoque,2026-09-25 15:16:00
+2101,Aprovar Crédito,2026-09-25 17:17:00
+2101,Emitir Nota Fiscal,2026-09-25 18:52:00
+2101,Enviar para Entrega,2026-09-25 22:15:00
+2101,Pedido Entregue,2026-09-27 14:47:00
+2102,Criar Pedido,2026-10-05 11:24:00
+2102,Verificar Estoque,2026-10-05 12:44:00
+2102,Verificar Estoque,2026-10-06 01:51:00
+2102,Aprovar Crédito,2026-10-06 02:59:00
+2102,Emitir Nota Fiscal,2026-10-06 04:53:00
+2102,Enviar para Entrega,2026-10-06 12:27:00
+2102,Pedido Entregue,2026-10-07 17:04:00
+2103,Criar Pedido,2026-08-08 12:18:00
+2103,Verificar Estoque,2026-08-08 13:33:00
+2103,Aprovar Crédito,2026-08-08 15:38:00
+2103,Emitir Nota Fiscal,2026-08-08 17:22:00
+2103,Pedido Cancelado pelo Cliente,2026-08-09 10:02:00
+2104,Criar Pedido,2026-08-09 08:18:00
+2104,Verificar Estoque,2026-08-09 09:33:00
+2104,Aprovar Crédito,2026-08-09 10:33:00
+2104,Emitir Nota Fiscal,2026-08-09 12:04:00
+2104,Enviar para Entrega,2026-08-09 17:21:00
+2104,Pedido Entregue,2026-08-17 17:21:00
+2105,Criar Pedido,2026-09-02 17:03:00
+2105,Verificar Estoque,2026-09-02 17:19:00
+2105,Aprovar Crédito,2026-09-02 19:34:00
+2105,Emitir Nota Fiscal,2026-09-02 21:33:00
+2105,Enviar para Entrega,2026-09-03 04:48:00
+2105,Pedido Entregue,2026-09-13 04:48:00
+2106,Criar Pedido,2026-08-11 13:07:00
+2106,Verificar Estoque,2026-08-11 13:28:00
+2106,Aprovar Crédito,2026-08-11 16:05:00
+2106,Emitir Nota Fiscal,2026-08-11 18:11:00
+2106,Enviar para Entrega,2026-08-11 22:03:00
+2106,Pedido Entregue,2026-08-24 22:03:00
+2107,Criar Pedido,2026-08-29 10:36:00
+2107,Verificar Estoque,2026-08-29 11:32:00
+2107,Aprovar Crédito,2026-08-29 12:48:00
+2107,Aprovar Crédito,2026-08-30 15:19:00
+2107,Emitir Nota Fiscal,2026-08-30 17:18:00
+2107,Enviar para Entrega,2026-08-30 21:59:00
+2107,Pedido Entregue,2026-08-31 13:32:00
+2108,Criar Pedido,2026-08-12 10:02:00
+2108,Verificar Estoque,2026-08-12 11:11:00
+2108,Aprovar Crédito,2026-08-12 13:45:00
+2108,Enviar para Entrega,2026-08-12 14:35:00
+2108,Emitir Nota Fiscal,2026-08-12 16:28:00
+2108,Pedido Entregue,2026-08-14 00:45:00
+2109,Criar Pedido,2026-09-01 16:27:00
+2109,Verificar Estoque,2026-09-01 17:07:00
+2109,Emitir Nota Fiscal,2026-09-01 18:27:00
+2109,Enviar para Entrega,2026-09-01 20:07:00
+2109,Aprovar Crédito,2026-09-01 22:07:00
+2109,Pedido Entregue,2026-09-02 21:27:00
+2110,Criar Pedido,2026-09-28 11:08:00
+2110,Verificar Estoque,2026-09-28 11:21:00
+2110,Aprovar Crédito,2026-09-28 12:41:00
+2110,Emitir Nota Fiscal,2026-09-28 14:00:00
+2110,Enviar para Entrega,2026-09-28 20:11:00
+2110,Pedido Entregue,2026-09-30 08:52:00
+2111,Criar Pedido,2026-09-06 09:00:00
+2111,Verificar Estoque,2026-09-06 10:11:00
+2111,Emitir Nota Fiscal,2026-09-06 13:06:00
+2111,Aprovar Crédito,2026-09-06 13:57:00
+2111,Enviar para Entrega,2026-09-06 16:22:00
+2111,Pedido Entregue,2026-09-07 09:23:00
+2112,Criar Pedido,2026-09-19 11:49:00
+2112,Verificar Estoque,2026-09-19 12:48:00
+2112,Aprovar Crédito,2026-09-19 15:12:00
+2112,Emitir Nota Fiscal,2026-09-19 15:51:00
+2112,Enviar para Entrega,2026-09-19 20:13:00
+2112,Pedido Entregue,2026-09-20 14:14:00
+2113,Criar Pedido,2026-09-08 16:29:00
+2113,Verificar Estoque,2026-09-08 17:09:00
+2113,Verificar Estoque,2026-09-10 13:41:00
+2113,Pedido Cancelado pelo Cliente,2026-09-10 15:21:00
+2114,Criar Pedido,2026-09-16 12:04:00
+2114,Verificar Estoque,2026-09-16 12:20:00
+2114,Aprovar Crédito,2026-09-16 14:43:00
+2114,Emitir Nota Fiscal,2026-09-16 16:29:00
+2114,Enviar para Entrega,2026-09-16 18:23:00
+2114,Pedido Entregue,2026-09-18 08:28:00
+2115,Criar Pedido,2026-09-16 13:40:00
+2115,Verificar Estoque,2026-09-16 14:09:00
+2115,Aprovar Crédito,2026-09-23 14:09:00
+2115,Emitir Nota Fiscal,2026-09-23 15:06:00
+2115,Enviar para Entrega,2026-09-23 21:54:00
+2115,Pedido Entregue,2026-09-25 13:17:00
+2116,Criar Pedido,2026-09-30 09:27:00
+2116,Verificar Estoque,2026-09-30 09:48:00
+2116,Aprovar Crédito,2026-10-04 09:48:00
+2116,Emitir Nota Fiscal,2026-10-04 11:19:00
+2116,Enviar para Entrega,2026-10-04 12:59:00
+2116,Pedido Entregue,2026-10-05 19:55:00
+2117,Criar Pedido,2026-08-15 17:09:00
+2117,Verificar Estoque,2026-08-15 17:34:00
+2117,Aprovar Crédito,2026-08-15 18:45:00
+2117,Emitir Nota Fiscal,2026-08-15 21:00:00
+2117,Enviar para Entrega,2026-08-16 03:53:00
+2117,Pedido Entregue,2026-08-16 17:44:00
+2118,Criar Pedido,2026-09-01 13:16:00
+2118,Verificar Estoque,2026-09-01 14:36:00
+2118,Aprovar Crédito,2026-09-01 16:48:00
+2118,Aprovar Crédito,2026-09-02 09:00:00
+2118,Emitir Nota Fiscal,2026-09-02 10:48:00
+2118,Enviar para Entrega,2026-09-02 15:23:00
+2118,Pedido Entregue,2026-09-04 05:19:00
+2119,Criar Pedido,2026-08-08 08:54:00
+2119,Verificar Estoque,2026-08-08 09:19:00
+2119,Verificar Estoque,2026-08-08 17:15:00
+2119,Aprovar Crédito,2026-08-08 18:52:00
+2119,Emitir Nota Fiscal,2026-08-08 20:54:00
+2119,Enviar para Entrega,2026-08-09 00:47:00
+2119,Pedido Entregue,2026-08-10 16:16:00
+2120,Criar Pedido,2026-09-12 11:41:00
+2120,Verificar Estoque,2026-09-12 12:31:00
+2120,Aprovar Crédito,2026-09-12 14:29:00
+2120,Emitir Nota Fiscal,2026-09-12 16:42:00
+2120,Enviar para Entrega,2026-09-12 20:47:00
+2120,Pedido Entregue,2026-09-13 09:17:00
+2121,Criar Pedido,2026-08-28 16:32:00
+2121,Verificar Estoque,2026-08-28 17:02:00
+2121,Aprovar Crédito,2026-08-28 19:15:00
+2121,Emitir Nota Fiscal,2026-08-28 19:45:00
+2121,Enviar para Entrega,2026-08-28 23:16:00
+2121,Pedido Entregue,2026-08-30 04:16:00
+2122,Criar Pedido,2026-10-06 14:19:00
+2122,Verificar Estoque,2026-10-06 14:59:00
+2122,Verificar Estoque,2026-10-09 16:51:00
+2122,Pedido Cancelado pelo Cliente,2026-10-09 18:31:00
+2123,Criar Pedido,2026-09-02 08:34:00
+2123,Verificar Estoque,2026-09-02 09:40:00
+2123,Verificar Estoque,2026-09-02 14:08:00
+2123,Aprovar Crédito,2026-09-02 14:58:00
+2123,Emitir Nota Fiscal,2026-09-02 16:38:00
+2123,Enviar para Entrega,2026-09-02 21:46:00
+2123,Pedido Entregue,2026-09-04 01:10:00
+2124,Criar Pedido,2026-08-21 17:51:00
+2124,Verificar Estoque,2026-08-21 18:53:00
+2124,Aprovar Crédito,2026-08-21 21:13:00
+2124,Emitir Nota Fiscal,2026-08-21 23:37:00
+2124,Enviar para Entrega,2026-08-22 06:09:00
+2124,Pedido Entregue,2026-09-01 06:09:00
+2125,Criar Pedido,2026-09-12 11:44:00
+2125,Verificar Estoque,2026-09-12 12:34:00
+2125,Aprovar Crédito,2026-09-12 14:24:00
+2125,Enviar para Entrega,2026-09-12 15:11:00
+2125,Emitir Nota Fiscal,2026-09-12 19:28:00
+2125,Pedido Entregue,2026-09-13 15:48:00
+2126,Criar Pedido,2026-08-26 09:09:00
+2126,Verificar Estoque,2026-08-26 10:13:00
+2126,Aprovar Crédito,2026-08-26 12:05:00
+2126,Emitir Nota Fiscal,2026-08-26 14:28:00
+2126,Enviar para Entrega,2026-08-26 17:32:00
+2126,Pedido Entregue,2026-08-28 00:07:00
+2127,Criar Pedido,2026-08-22 11:12:00
+2127,Verificar Estoque,2026-08-22 11:41:00
+2127,Aprovar Crédito,2026-08-26 11:41:00
+2127,Emitir Nota Fiscal,2026-08-26 13:08:00
+2127,Enviar para Entrega,2026-08-26 14:55:00
+2127,Pedido Entregue,2026-08-27 23:46:00
+2128,Criar Pedido,2026-10-02 12:14:00
+2128,Verificar Estoque,2026-10-02 12:35:00
+2128,Aprovar Crédito,2026-10-10 12:35:00
+2128,Emitir Nota Fiscal,2026-10-10 14:15:00
+2128,Enviar para Entrega,2026-10-10 16:46:00
+2128,Pedido Entregue,2026-10-11 03:48:00
+2129,Criar Pedido,2026-09-20 17:12:00
+2129,Verificar Estoque,2026-09-20 17:44:00
+2129,Aprovar Crédito,2026-09-20 19:47:00
+2129,Emitir Nota Fiscal,2026-09-20 20:50:00
+2129,Enviar para Entrega,2026-09-21 03:20:00
+2129,Pedido Entregue,2026-09-22 03:44:00
+2130,Criar Pedido,2026-08-03 10:21:00
+2130,Verificar Estoque,2026-08-03 10:37:00
+2130,Aprovar Crédito,2026-08-03 12:08:00
+2130,Emitir Nota Fiscal,2026-08-03 13:16:00
+2130,Enviar para Entrega,2026-08-03 18:12:00
+2130,Pedido Entregue,2026-08-05 10:43:00
+2131,Criar Pedido,2026-09-20 16:56:00
+2131,Verificar Estoque,2026-09-20 17:37:00
+2131,Aprovar Crédito,2026-09-20 20:15:00
+2131,Emitir Nota Fiscal,2026-09-20 22:18:00
+2132,Criar Pedido,2026-09-07 09:47:00
+2132,Verificar Estoque,2026-09-07 10:42:00
+2132,Aprovar Crédito,2026-09-07 13:25:00
+2132,Enviar para Entrega,2026-09-07 14:43:00
+2132,Emitir Nota Fiscal,2026-09-07 21:28:00
+2132,Pedido Entregue,2026-09-09 08:27:00
+2133,Criar Pedido,2026-10-07 13:18:00
+2133,Verificar Estoque,2026-10-07 13:46:00
+2133,Aprovar Crédito,2026-10-07 15:35:00
+2133,Emitir Nota Fiscal,2026-10-07 18:00:00
+2133,Enviar para Entrega,2026-10-08 00:21:00
+2133,Pedido Entregue,2026-10-09 06:38:00
+2134,Criar Pedido,2026-09-25 14:37:00
+2134,Verificar Estoque,2026-09-25 14:48:00
+2134,Verificar Estoque,2026-09-26 00:32:00
+2134,Aprovar Crédito,2026-09-26 02:16:00
+2134,Emitir Nota Fiscal,2026-09-26 04:20:00
+2134,Enviar para Entrega,2026-09-26 09:07:00
+2134,Pedido Entregue,2026-09-26 23:39:00
+2135,Criar Pedido,2026-08-08 08:53:00
+2135,Verificar Estoque,2026-08-08 09:37:00
+2135,Aprovar Crédito,2026-08-08 11:21:00
+2135,Emitir Nota Fiscal,2026-08-08 11:55:00
+2135,Preparar para Envio,2026-08-16 11:55:00
+2135,Enviar para Entrega,2026-08-16 16:49:00
+2135,Pedido Entregue,2026-08-18 03:25:00
+2136,Criar Pedido,2026-09-21 10:14:00
+2136,Verificar Estoque,2026-09-21 11:08:00
+2136,Verificar Estoque,2026-09-21 13:50:00
+2136,Aprovar Crédito,2026-09-21 14:56:00
+2136,Emitir Nota Fiscal,2026-09-21 15:43:00
+2136,Enviar para Entrega,2026-09-21 21:36:00
+2136,Pedido Entregue,2026-09-23 01:19:00
+2137,Criar Pedido,2026-10-02 17:54:00
+2137,Aprovar Crédito,2026-10-02 20:22:00
+2137,Emitir Nota Fiscal,2026-10-02 22:23:00
+2137,Enviar para Entrega,2026-10-03 04:00:00
+2137,Pedido Entregue,2026-10-04 05:08:00
+2138,Criar Pedido,2026-08-28 16:00:00
+2138,Verificar Estoque,2026-08-28 16:50:00
+2138,Aprovar Crédito,2026-08-28 18:41:00
+2138,Emitir Nota Fiscal,2026-08-28 20:36:00
+2138,Preparar para Envio,2026-09-05 20:36:00
+2138,Enviar para Entrega,2026-09-06 01:30:00
+2138,Pedido Entregue,2026-09-07 02:00:00
+2139,Criar Pedido,2026-08-29 10:22:00
+2139,Verificar Estoque,2026-08-29 11:10:00
+2140,Criar Pedido,2026-08-17 13:43:00
+2140,Verificar Estoque,2026-08-17 14:18:00
+2140,Aprovar Crédito,2026-08-17 15:45:00
+2140,Emitir Nota Fiscal,2026-08-17 16:53:00
+2140,Enviar para Entrega,2026-08-17 19:32:00
+2140,Pedido Entregue,2026-08-19 09:51:00
+2141,Criar Pedido,2026-09-12 09:36:00
+2141,Verificar Estoque,2026-09-12 10:09:00
+2141,Aprovar Crédito,2026-09-12 12:27:00
+2141,Enviar para Entrega,2026-09-12 14:54:00
+2141,Emitir Nota Fiscal,2026-09-12 21:47:00
+2141,Pedido Entregue,2026-09-13 19:11:00
+2142,Criar Pedido,2026-09-09 13:10:00
+2142,Verificar Estoque,2026-09-09 13:43:00
+2142,Aprovar Crédito,2026-09-09 15:06:00
+2142,Emitir Nota Fiscal,2026-09-09 16:54:00
+2142,Enviar para Entrega,2026-09-09 19:28:00
+2142,Pedido Entregue,2026-09-10 19:47:00
+2143,Criar Pedido,2026-08-21 09:37:00
+2143,Verificar Estoque,2026-08-21 10:17:00
+2143,Verificar Estoque,2026-08-23 10:15:00
+2143,Pedido Cancelado pelo Cliente,2026-08-23 11:55:00
+2144,Criar Pedido,2026-09-24 17:04:00
+2144,Verificar Estoque,2026-09-24 17:46:00
+2144,Aprovar Crédito,2026-09-24 19:45:00
+2144,Emitir Nota Fiscal,2026-09-24 20:28:00
+2144,Enviar para Entrega,2026-09-25 02:53:00
+2144,Pedido Entregue,2026-09-25 17:48:00
+2145,Criar Pedido,2026-08-05 17:47:00
+2145,Verificar Estoque,2026-08-05 18:27:00
+2145,Verificar Estoque,2026-08-08 10:33:00
+2145,Pedido Cancelado pelo Cliente,2026-08-08 12:13:00
+2146,Criar Pedido,2026-08-18 10:03:00
+2146,Verificar Estoque,2026-08-18 10:58:00
+2146,Aprovar Crédito,2026-08-18 13:40:00
+2146,Aprovar Crédito,2026-08-18 16:26:00
+2146,Emitir Nota Fiscal,2026-08-18 18:53:00
+2146,Enviar para Entrega,2026-08-19 02:32:00
+2146,Pedido Entregue,2026-08-20 10:58:00
+2147,Criar Pedido,2026-09-18 14:43:00
+2147,Verificar Estoque,2026-09-18 16:00:00
+2147,Aprovar Crédito,2026-09-23 16:00:00
+2147,Emitir Nota Fiscal,2026-09-23 18:26:00
+2147,Enviar para Entrega,2026-09-23 19:57:00
+2147,Pedido Entregue,2026-09-24 13:03:00
+2148,Criar Pedido,2026-09-13 09:19:00
+2148,Verificar Estoque,2026-09-13 09:52:00
+2148,Aprovar Crédito,2026-09-13 12:27:00
+2148,Emitir Nota Fiscal,2026-09-13 14:35:00
+2148,Enviar para Entrega,2026-09-13 20:17:00
+2148,Pedido Entregue,2026-09-23 20:17:00
+2149,Criar Pedido,2026-09-23 17:50:00
+2149,Verificar Estoque,2026-09-23 18:12:00
+2149,Emitir Nota Fiscal,2026-09-23 19:47:00
+2149,Aprovar Crédito,2026-09-23 21:47:00
+2149,Enviar para Entrega,2026-09-24 05:14:00
+2149,Pedido Entregue,2026-09-25 14:28:00
+2150,Criar Pedido,2026-09-16 10:07:00
+2150,Verificar Estoque,2026-09-16 11:08:00
+2150,Aprovar Crédito,2026-09-16 13:25:00
+2150,Emitir Nota Fiscal,2026-09-16 14:39:00
+2150,Emitir Nota Fiscal,2026-09-16 15:33:00
+2150,Enviar para Entrega,2026-09-16 20:56:00
+2150,Pedido Entregue,2026-09-18 05:22:00
+2151,Criar Pedido,2026-08-31 17:53:00
+2151,Verificar Estoque,2026-08-31 18:19:00
+2151,Aprovar Crédito,2026-08-31 20:41:00
+2151,Emitir Nota Fiscal,2026-08-31 21:23:00
+2151,Enviar para Entrega,2026-09-01 01:11:00
+2151,Pedido Entregue,2026-09-02 01:36:00
+2152,Criar Pedido,2026-10-01 09:09:00
+2152,Verificar Estoque,2026-10-01 09:39:00
+2152,Pedido Cancelado pelo Cliente,2026-10-01 10:39:00
+2152,Criar Pedido,2026-10-01 13:59:00
+2152,Verificar Estoque,2026-10-01 14:29:00
+2152,Aprovar Crédito,2026-10-01 15:29:00
+2152,Emitir Nota Fiscal,2026-10-01 16:59:00
+2152,Enviar para Entrega,2026-10-01 18:59:00
+2152,Pedido Entregue,2026-10-02 14:59:00
+2153,Criar Pedido,2026-09-30 15:30:00
+2153,Verificar Estoque,2026-09-30 15:56:00
+2153,Aprovar Crédito,2026-09-30 17:28:00
+2153,Emitir Nota Fiscal,2026-09-30 18:57:00
+2153,Enviar para Entrega,2026-10-01 01:32:00
+2153,Pedido Entregue,2026-10-01 19:52:00
+2154,Criar Pedido,2026-09-13 08:36:00
+2154,Verificar Estoque,2026-09-13 09:11:00
+2154,Aprovar Crédito,2026-09-13 11:22:00
+2154,Aprovar Crédito,2026-09-14 14:42:00
+2154,Emitir Nota Fiscal,2026-09-14 16:39:00
+2154,Enviar para Entrega,2026-09-14 22:12:00
+2154,Pedido Entregue,2026-09-15 11:58:00
+2155,Criar Pedido,2026-08-29 17:30:00
+2155,Verificar Estoque,2026-08-29 18:41:00
+2155,Verificar Estoque,2026-08-30 05:12:00
+2155,Aprovar Crédito,2026-08-30 07:01:00
+2155,Emitir Nota Fiscal,2026-08-30 09:08:00
+2155,Enviar para Entrega,2026-08-30 11:27:00
+2155,Pedido Entregue,2026-08-31 07:46:00
+2156,Criar Pedido,2026-09-28 12:06:00
+2156,Verificar Estoque,2026-09-28 12:23:00
+2156,Aprovar Crédito,2026-09-28 14:37:00
+2156,Emitir Nota Fiscal,2026-09-28 15:07:00
+2156,Enviar para Entrega,2026-09-28 19:15:00
+2156,Pedido Entregue,2026-09-29 18:44:00
+2157,Criar Pedido,2026-08-25 15:27:00
+2157,Verificar Estoque,2026-08-25 15:40:00
+2157,Aprovar Crédito,2026-08-28 15:40:00
+2157,Emitir Nota Fiscal,2026-08-28 17:29:00
+2157,Enviar para Entrega,2026-08-28 22:18:00
+2157,Pedido Entregue,2026-08-29 13:56:00
+2158,Criar Pedido,2026-09-06 11:47:00
+2158,Verificar Estoque,2026-09-06 12:17:00
+2158,Pedido Cancelado pelo Cliente,2026-09-06 13:17:00
+2158,Criar Pedido,2026-09-06 16:37:00
+2158,Verificar Estoque,2026-09-06 17:07:00
+2158,Aprovar Crédito,2026-09-06 18:07:00
+2158,Emitir Nota Fiscal,2026-09-06 19:37:00
+2158,Enviar para Entrega,2026-09-06 21:37:00
+2158,Pedido Entregue,2026-09-07 17:37:00
+2159,Criar Pedido,2026-10-02 10:21:00
+2159,Verificar Estoque,2026-10-02 11:06:00
+2159,Aprovar Crédito,2026-10-02 12:17:00
+2159,Emitir Nota Fiscal,2026-10-02 13:50:00
+2159,Emitir Nota Fiscal,2026-10-02 16:02:00
+2159,Enviar para Entrega,2026-10-02 18:17:00
+2159,Pedido Entregue,2026-10-04 07:48:00
+2160,Criar Pedido,2026-09-09 08:14:00
+2160,Verificar Estoque,2026-09-09 08:54:00
+2160,Emitir Nota Fiscal,2026-09-09 10:14:00
+2160,Enviar para Entrega,2026-09-09 11:54:00
+2160,Aprovar Crédito,2026-09-09 13:54:00
+2160,Pedido Entregue,2026-09-10 13:14:00
+2161,Criar Pedido,2026-09-07 10:24:00
+2161,Verificar Estoque,2026-09-07 10:50:00
+2161,Aprovar Crédito,2026-09-07 12:34:00
+2161,Aprovar Crédito,2026-09-08 14:08:00
+2161,Emitir Nota Fiscal,2026-09-08 16:29:00
+2161,Enviar para Entrega,2026-09-08 23:52:00
+2161,Pedido Entregue,2026-09-09 10:34:00
+2162,Criar Pedido,2026-10-05 17:20:00
+2162,Verificar Estoque,2026-10-05 17:55:00
+2162,Verificar Estoque,2026-10-06 04:21:00
+2162,Aprovar Crédito,2026-10-06 06:10:00
+2162,Emitir Nota Fiscal,2026-10-06 08:31:00
+2162,Enviar para Entrega,2026-10-06 14:49:00
+2162,Pedido Entregue,2026-10-07 04:31:00
+2163,Criar Pedido,2026-08-31 10:16:00
+2163,Verificar Estoque,2026-08-31 10:41:00
+2163,Verificar Estoque,2026-08-31 14:07:00
+2163,Aprovar Crédito,2026-08-31 15:48:00
+2163,Emitir Nota Fiscal,2026-08-31 16:31:00
+2163,Enviar para Entrega,2026-08-31 23:24:00
+2163,Pedido Entregue,2026-09-01 17:43:00
+2164,Criar Pedido,2026-09-04 15:05:00
+2164,Verificar Estoque,2026-09-04 15:59:00
+2164,Aprovar Crédito,2026-09-04 16:51:00
+2164,Emitir Nota Fiscal,2026-09-04 18:04:00
+2164,Pedido Cancelado pelo Cliente,2026-09-04 20:37:00
+2165,Criar Pedido,2026-09-05 10:06:00
+2165,Verificar Estoque,2026-09-05 10:44:00
+2165,Aprovar Crédito,2026-09-05 12:45:00
+2165,Emitir Nota Fiscal,2026-09-05 13:31:00
+2165,Emitir Nota Fiscal,2026-09-05 15:08:00
+2165,Enviar para Entrega,2026-09-05 20:48:00
+2165,Pedido Entregue,2026-09-06 16:44:00
+2166,Criar Pedido,2026-10-04 08:27:00
+2166,Verificar Estoque,2026-10-04 09:08:00
+2166,Aprovar Crédito,2026-10-14 09:08:00
+2166,Emitir Nota Fiscal,2026-10-14 10:10:00
+2166,Enviar para Entrega,2026-10-14 12:56:00
+2166,Pedido Entregue,2026-10-15 01:15:00
+2167,Criar Pedido,2026-09-22 17:23:00
+2167,Verificar Estoque,2026-09-22 17:41:00
+2167,Emitir Nota Fiscal,2026-09-22 18:21:00
+2167,Aprovar Crédito,2026-09-22 20:17:00
+2167,Enviar para Entrega,2026-09-23 01:06:00
+2167,Pedido Entregue,2026-09-23 19:33:00
+2168,Criar Pedido,2026-09-16 09:06:00
+2168,Verificar Estoque,2026-09-16 09:57:00
+2168,Aprovar Crédito,2026-09-24 09:57:00
+2168,Emitir Nota Fiscal,2026-09-24 11:00:00
+2168,Enviar para Entrega,2026-09-24 18:12:00
+2168,Pedido Entregue,2026-09-25 12:57:00
+2169,Criar Pedido,2026-09-24 09:03:00
+2169,Verificar Estoque,2026-09-24 09:40:00
+2169,Aprovar Crédito,2026-09-24 10:15:00
+2169,Emitir Nota Fiscal,2026-09-24 12:29:00
+2169,Enviar para Entrega,2026-09-24 17:08:00
+2169,Pedido Entregue,2026-09-25 13:20:00
+2170,Criar Pedido,2026-09-28 15:36:00
+2170,Verificar Estoque,2026-09-28 16:16:00
+2170,Verificar Estoque,2026-09-30 04:40:00
+2170,Pedido Cancelado pelo Cliente,2026-09-30 06:20:00
+2171,Criar Pedido,2026-09-18 15:40:00
+2171,Verificar Estoque,2026-09-18 16:50:00
+2171,Aprovar Crédito,2026-09-18 19:50:00
+2171,Emitir Nota Fiscal,2026-09-18 21:13:00
+2171,Enviar para Entrega,2026-09-18 22:48:00
+2171,Pedido Entregue,2026-09-20 09:41:00
+2172,Criar Pedido,2026-09-11 10:16:00
+2172,Verificar Estoque,2026-09-11 11:16:00
+2172,Aprovar Crédito,2026-09-11 14:13:00
+2172,Emitir Nota Fiscal,2026-09-11 16:43:00
+2172,Emitir Nota Fiscal,2026-09-11 17:58:00
+2172,Enviar para Entrega,2026-09-11 19:41:00
+2172,Pedido Entregue,2026-09-13 11:58:00
+2173,Criar Pedido,2026-09-03 10:55:00
+2173,Verificar Estoque,2026-09-03 12:04:00
+2173,Aprovar Crédito,2026-09-03 13:50:00
+2173,Aprovar Crédito,2026-09-03 20:28:00
+2173,Emitir Nota Fiscal,2026-09-03 21:42:00
+2173,Enviar para Entrega,2026-09-04 01:01:00
+2173,Pedido Entregue,2026-09-04 15:04:00
+2174,Criar Pedido,2026-08-12 10:35:00
+2174,Verificar Estoque,2026-08-12 11:52:00
+2174,Aprovar Crédito,2026-08-12 12:37:00
+2174,Enviar para Entrega,2026-08-12 14:22:00
+2174,Emitir Nota Fiscal,2026-08-12 17:08:00
+2174,Pedido Entregue,2026-08-13 05:59:00
+2175,Criar Pedido,2026-09-19 12:40:00
+2175,Aprovar Crédito,2026-09-19 14:01:00
+2175,Emitir Nota Fiscal,2026-09-19 16:25:00
+2175,Enviar para Entrega,2026-09-19 21:42:00
+2175,Pedido Entregue,2026-09-20 07:51:00
+2176,Criar Pedido,2026-09-11 15:01:00
+2176,Verificar Estoque,2026-09-11 15:18:00
+2176,Aprovar Crédito,2026-09-11 17:36:00
+2176,Emitir Nota Fiscal,2026-09-11 19:42:00
+2176,Preparar para Envio,2026-09-18 19:42:00
+2176,Enviar para Entrega,2026-09-19 01:23:00
+2176,Pedido Entregue,2026-09-20 12:42:00
+2177,Criar Pedido,2026-09-07 09:31:00
+2177,Verificar Estoque,2026-09-07 10:37:00
+2177,Verificar Estoque,2026-09-07 12:56:00
+2177,Aprovar Crédito,2026-09-07 13:59:00
+2177,Emitir Nota Fiscal,2026-09-07 14:53:00
+2177,Enviar para Entrega,2026-09-07 22:09:00
+2177,Pedido Entregue,2026-09-08 16:25:00
+2178,Criar Pedido,2026-08-22 12:10:00
+2178,Verificar Estoque,2026-08-22 12:22:00
+2178,Aprovar Crédito,2026-08-22 15:01:00
+2178,Emitir Nota Fiscal,2026-08-22 16:13:00
+2178,Enviar para Entrega,2026-08-22 22:37:00
+2178,Pedido Entregue,2026-08-23 16:32:00
+2179,Criar Pedido,2026-09-18 17:21:00
+2179,Verificar Estoque,2026-09-18 18:14:00
+2179,Aprovar Crédito,2026-09-18 18:59:00
+2179,Aprovar Crédito,2026-09-19 22:50:00
+2179,Emitir Nota Fiscal,2026-09-20 01:19:00
+2179,Enviar para Entrega,2026-09-20 08:41:00
+2179,Pedido Entregue,2026-09-21 05:33:00
+2180,Criar Pedido,2026-09-04 14:04:00
+2180,Verificar Estoque,2026-09-04 14:14:00
+2180,Aprovar Crédito,2026-09-04 16:17:00
+2180,Emitir Nota Fiscal,2026-09-04 17:24:00
+2180,Enviar para Entrega,2026-09-05 00:03:00
+2180,Pedido Entregue,2026-09-06 14:34:00
+2181,Criar Pedido,2026-09-22 09:28:00
+2181,Verificar Estoque,2026-09-22 10:22:00
+2181,Aprovar Crédito,2026-09-22 12:25:00
+2181,Emitir Nota Fiscal,2026-09-22 14:54:00
+2181,Enviar para Entrega,2026-09-22 22:41:00
+2181,Pedido Entregue,2026-09-24 03:29:00
+2182,Criar Pedido,2026-08-31 08:04:00
+2182,Verificar Estoque,2026-08-31 08:26:00
+2182,Aprovar Crédito,2026-08-31 11:22:00
+2182,Emitir Nota Fiscal,2026-08-31 13:32:00
+2182,Enviar para Entrega,2026-08-31 21:01:00
+2182,Pedido Entregue,2026-09-01 13:57:00
+2183,Criar Pedido,2026-08-07 16:52:00
+2183,Verificar Estoque,2026-08-07 17:03:00
+2183,Aprovar Crédito,2026-08-07 18:58:00
+2183,Enviar para Entrega,2026-08-07 20:42:00
+2183,Emitir Nota Fiscal,2026-08-08 02:36:00
+2183,Pedido Entregue,2026-08-09 01:09:00
+2184,Criar Pedido,2026-08-05 17:19:00
+2184,Verificar Estoque,2026-08-05 18:03:00
+2184,Aprovar Crédito,2026-08-05 19:59:00
+2184,Emitir Nota Fiscal,2026-08-05 21:11:00
+2184,Emitir Nota Fiscal,2026-08-05 21:54:00
+2184,Enviar para Entrega,2026-08-06 03:01:00
+2184,Pedido Entregue,2026-08-07 18:17:00
+2185,Criar Pedido,2026-09-05 15:10:00
+2185,Verificar Estoque,2026-09-05 15:56:00
+2185,Emitir Nota Fiscal,2026-09-05 18:03:00
+2185,Aprovar Crédito,2026-09-05 20:17:00
+2185,Enviar para Entrega,2026-09-06 03:51:00
+2185,Pedido Entregue,2026-09-07 04:46:00
+2186,Criar Pedido,2026-08-23 16:34:00
+2186,Verificar Estoque,2026-08-23 17:11:00
+2186,Aprovar Crédito,2026-09-01 17:11:00
+2186,Emitir Nota Fiscal,2026-09-01 19:05:00
+2186,Enviar para Entrega,2026-09-01 20:49:00
+2186,Pedido Entregue,2026-09-02 19:09:00
+2187,Criar Pedido,2026-08-27 15:49:00
+2187,Verificar Estoque,2026-08-27 16:19:00
+2187,Pedido Cancelado pelo Cliente,2026-08-27 17:19:00
+2187,Criar Pedido,2026-08-27 20:39:00
+2187,Verificar Estoque,2026-08-27 21:09:00
+2187,Aprovar Crédito,2026-08-27 22:09:00
+2187,Emitir Nota Fiscal,2026-08-27 23:39:00
+2187,Enviar para Entrega,2026-08-28 01:39:00
+2187,Pedido Entregue,2026-08-28 21:39:00
+2188,Criar Pedido,2026-08-26 16:12:00
+2188,Verificar Estoque,2026-08-26 17:11:00
+2188,Aprovar Crédito,2026-08-26 19:33:00
+2188,Emitir Nota Fiscal,2026-08-26 20:19:00
+2188,Enviar para Entrega,2026-08-26 23:55:00
+2188,Pedido Entregue,2026-09-03 23:55:00
+2189,Criar Pedido,2026-09-13 12:03:00
+2189,Verificar Estoque,2026-09-13 12:52:00
+2189,Aprovar Crédito,2026-09-13 14:43:00
+2189,Aprovar Crédito,2026-09-13 22:54:00
+2189,Emitir Nota Fiscal,2026-09-13 23:37:00
+2189,Enviar para Entrega,2026-09-14 06:23:00
+2189,Pedido Entregue,2026-09-15 05:35:00
+2190,Criar Pedido,2026-10-04 11:51:00
+2190,Aprovar Crédito,2026-10-04 13:29:00
+2190,Emitir Nota Fiscal,2026-10-04 14:45:00
+2190,Enviar para Entrega,2026-10-04 16:44:00
+2190,Pedido Entregue,2026-10-05 04:50:00
+2191,Criar Pedido,2026-08-31 13:09:00
+2191,Verificar Estoque,2026-08-31 13:41:00
+2191,Aprovar Crédito,2026-08-31 14:40:00
+2191,Emitir Nota Fiscal,2026-08-31 16:06:00
+2191,Enviar para Entrega,2026-08-31 20:50:00
+2191,Pedido Entregue,2026-09-16 20:50:00
+2192,Criar Pedido,2026-09-18 17:33:00
+2192,Verificar Estoque,2026-09-18 17:54:00
+2192,Verificar Estoque,2026-09-18 19:34:00
+2192,Aprovar Crédito,2026-09-18 21:20:00
+2192,Emitir Nota Fiscal,2026-09-18 22:36:00
+2192,Enviar para Entrega,2026-09-19 05:57:00
+2192,Pedido Entregue,2026-09-20 06:48:00
+2193,Criar Pedido,2026-10-04 11:13:00
+2193,Verificar Estoque,2026-10-04 11:32:00
+2193,Aprovar Crédito,2026-10-04 14:11:00
+2193,Emitir Nota Fiscal,2026-10-04 14:42:00
+2193,Enviar para Entrega,2026-10-04 22:03:00
+2193,Pedido Entregue,2026-10-05 08:28:00
+2194,Criar Pedido,2026-08-07 17:24:00
+2194,Verificar Estoque,2026-08-07 18:42:00
+2194,Aprovar Crédito,2026-08-07 21:11:00
+2194,Emitir Nota Fiscal,2026-08-07 22:32:00
+2194,Enviar para Entrega,2026-08-08 01:28:00
+2194,Pedido Entregue,2026-08-08 16:37:00
+2195,Criar Pedido,2026-09-08 08:28:00
+2195,Verificar Estoque,2026-09-08 09:02:00
+2195,Aprovar Crédito,2026-09-08 11:02:00
+2195,Emitir Nota Fiscal,2026-09-08 13:23:00
+2195,Emitir Nota Fiscal,2026-09-08 15:54:00
+2195,Enviar para Entrega,2026-09-08 19:07:00
+2195,Pedido Entregue,2026-09-10 12:29:00
+2196,Criar Pedido,2026-09-24 13:31:00
+2196,Verificar Estoque,2026-09-24 14:22:00
+2196,Aprovar Crédito,2026-09-24 15:51:00
+2196,Emitir Nota Fiscal,2026-09-24 16:45:00
+2196,Enviar para Entrega,2026-09-24 19:58:00
+2196,Pedido Entregue,2026-10-02 19:58:00
+2197,Criar Pedido,2026-08-13 08:05:00
+2197,Verificar Estoque,2026-08-13 08:18:00
+2197,Aprovar Crédito,2026-08-13 09:03:00
+2197,Emitir Nota Fiscal,2026-08-13 11:06:00
+2197,Enviar para Entrega,2026-08-13 15:10:00
+2197,Pedido Entregue,2026-08-15 00:58:00
+2198,Criar Pedido,2026-08-12 10:36:00
+2198,Verificar Estoque,2026-08-12 11:50:00
+2198,Emitir Nota Fiscal,2026-08-12 14:23:00
+2198,Aprovar Crédito,2026-08-12 16:14:00
+2198,Enviar para Entrega,2026-08-12 23:24:00
+2198,Pedido Entregue,2026-08-13 11:09:00
+2199,Criar Pedido,2026-08-11 09:20:00
+2199,Verificar Estoque,2026-08-11 10:19:00
+2199,Aprovar Crédito,2026-08-11 12:51:00
+2199,Emitir Nota Fiscal,2026-08-11 15:02:00
+2199,Enviar para Entrega,2026-08-11 21:56:00
+2199,Pedido Entregue,2026-08-13 06:12:00
+2200,Criar Pedido,2026-09-07 17:07:00
+2200,Verificar Estoque,2026-09-07 17:55:00
+2201,Criar Pedido,2026-09-27 12:14:00
+2201,Verificar Estoque,2026-09-27 13:05:00
+2201,Aprovar Crédito,2026-09-27 14:10:00
+2201,Emitir Nota Fiscal,2026-09-27 16:38:00
+2201,Emitir Nota Fiscal,2026-09-27 17:40:00
+2201,Enviar para Entrega,2026-09-28 01:36:00
+2201,Pedido Entregue,2026-09-28 12:51:00
+2202,Criar Pedido,2026-09-16 15:06:00
+2202,Verificar Estoque,2026-09-16 16:14:00
+2202,Emitir Nota Fiscal,2026-09-16 19:04:00
+2202,Aprovar Crédito,2026-09-16 20:51:00
+2202,Enviar para Entrega,2026-09-16 23:25:00
+2202,Pedido Entregue,2026-09-18 11:25:00
+2203,Criar Pedido,2026-09-21 09:55:00
+2203,Verificar Estoque,2026-09-21 10:33:00
+2203,Aprovar Crédito,2026-09-21 13:19:00
+2203,Emitir Nota Fiscal,2026-09-21 15:21:00
+2203,Enviar para Entrega,2026-09-21 18:48:00
+2203,Pedido Entregue,2026-10-07 18:48:00
+2204,Criar Pedido,2026-10-03 09:02:00
+2204,Verificar Estoque,2026-10-03 10:14:00
+2204,Verificar Estoque,2026-10-03 19:00:00
+2204,Aprovar Crédito,2026-10-03 20:03:00
+2204,Emitir Nota Fiscal,2026-10-03 22:07:00
+2204,Enviar para Entrega,2026-10-04 03:10:00
+2204,Pedido Entregue,2026-10-04 13:21:00
+2205,Criar Pedido,2026-09-03 08:49:00
+2205,Verificar Estoque,2026-09-03 09:17:00
+2205,Aprovar Crédito,2026-09-03 11:14:00
+2205,Emitir Nota Fiscal,2026-09-03 12:53:00
+2205,Pedido Cancelado pelo Cliente,2026-09-03 22:52:00
+2206,Criar Pedido,2026-09-09 15:22:00
+2206,Verificar Estoque,2026-09-09 15:50:00
+2206,Aprovar Crédito,2026-09-09 18:12:00
+2206,Emitir Nota Fiscal,2026-09-09 18:48:00
+2206,Enviar para Entrega,2026-09-09 20:44:00
+2206,Pedido Entregue,2026-09-20 20:44:00
+2207,Criar Pedido,2026-08-26 15:49:00
+2207,Verificar Estoque,2026-08-26 16:29:00
+2207,Emitir Nota Fiscal,2026-08-26 17:49:00
+2207,Enviar para Entrega,2026-08-26 19:29:00
+2207,Aprovar Crédito,2026-08-26 21:29:00
+2207,Pedido Entregue,2026-08-27 20:49:00
+2208,Criar Pedido,2026-08-20 10:08:00
+2208,Verificar Estoque,2026-08-20 10:56:00
+2208,Aprovar Crédito,2026-08-20 12:50:00
+2209,Criar Pedido,2026-09-18 12:00:00
+2209,Verificar Estoque,2026-09-18 13:09:00
+2209,Aprovar Crédito,2026-09-18 15:52:00
+2209,Emitir Nota Fiscal,2026-09-18 16:34:00
+2209,Enviar para Entrega,2026-09-18 18:09:00
+2209,Pedido Entregue,2026-09-19 13:20:00
+2210,Criar Pedido,2026-09-22 11:12:00
+2210,Verificar Estoque,2026-09-22 11:37:00
+2210,Aprovar Crédito,2026-09-22 12:13:00
+2210,Emitir Nota Fiscal,2026-09-22 14:08:00
+2210,Enviar para Entrega,2026-09-22 20:21:00
+2210,Pedido Entregue,2026-09-24 07:55:00
+2211,Criar Pedido,2026-09-26 09:05:00
+2211,Verificar Estoque,2026-09-26 09:47:00
+2211,Aprovar Crédito,2026-09-26 11:57:00
+2211,Emitir Nota Fiscal,2026-09-26 12:32:00
+2211,Emitir Nota Fiscal,2026-09-26 13:34:00
+2211,Enviar para Entrega,2026-09-26 16:46:00
+2211,Pedido Entregue,2026-09-28 02:59:00
+2212,Criar Pedido,2026-08-25 16:33:00
+2212,Verificar Estoque,2026-08-25 17:07:00
+2212,Aprovar Crédito,2026-08-25 19:34:00
+2212,Emitir Nota Fiscal,2026-08-25 21:16:00
+2212,Enviar para Entrega,2026-08-26 02:21:00
+2212,Pedido Entregue,2026-09-09 02:21:00
+2213,Criar Pedido,2026-10-05 08:40:00
+2213,Aprovar Crédito,2026-10-05 09:43:00
+2213,Emitir Nota Fiscal,2026-10-05 12:02:00
+2213,Enviar para Entrega,2026-10-05 19:29:00
+2213,Pedido Entregue,2026-10-07 05:24:00
+2214,Criar Pedido,2026-08-21 12:17:00
+2214,Verificar Estoque,2026-08-21 12:58:00
+2214,Aprovar Crédito,2026-08-21 13:41:00
+2214,Emitir Nota Fiscal,2026-08-21 15:06:00
+2214,Enviar para Entrega,2026-08-21 17:27:00
+2214,Pedido Entregue,2026-08-23 10:08:00
+2215,Criar Pedido,2026-08-09 14:05:00
+2215,Verificar Estoque,2026-08-09 14:52:00
+2215,Verificar Estoque,2026-08-09 19:32:00
+2215,Aprovar Crédito,2026-08-09 20:31:00
+2215,Emitir Nota Fiscal,2026-08-09 21:17:00
+2215,Enviar para Entrega,2026-08-10 00:27:00
+2215,Pedido Entregue,2026-08-10 12:48:00
+2216,Criar Pedido,2026-08-29 17:27:00
+2216,Verificar Estoque,2026-08-29 18:40:00
+2216,Verificar Estoque,2026-08-30 04:16:00
+2216,Aprovar Crédito,2026-08-30 06:24:00
+2216,Emitir Nota Fiscal,2026-08-30 07:54:00
+2216,Enviar para Entrega,2026-08-30 10:32:00
+2216,Pedido Entregue,2026-08-31 16:25:00
+2217,Criar Pedido,2026-08-20 11:54:00
+2217,Verificar Estoque,2026-08-20 13:07:00
+2217,Aprovar Crédito,2026-08-27 13:07:00
+2217,Emitir Nota Fiscal,2026-08-27 15:11:00
+2217,Enviar para Entrega,2026-08-27 22:35:00
+2217,Pedido Entregue,2026-08-28 17:56:00
+2218,Criar Pedido,2026-10-06 15:08:00
+2218,Verificar Estoque,2026-10-06 16:24:00
+2218,Emitir Nota Fiscal,2026-10-06 18:32:00
+2218,Aprovar Crédito,2026-10-06 19:57:00
+2218,Enviar para Entrega,2026-10-07 01:54:00
+2218,Pedido Entregue,2026-10-08 14:14:00
+2219,Criar Pedido,2026-09-12 14:42:00
+2219,Verificar Estoque,2026-09-12 15:24:00
+2219,Aprovar Crédito,2026-09-12 17:43:00
+2219,Emitir Nota Fiscal,2026-09-12 19:42:00
+2219,Enviar para Entrega,2026-09-13 00:16:00
+2219,Pedido Entregue,2026-09-24 00:16:00
+2220,Criar Pedido,2026-08-10 11:51:00
+2220,Verificar Estoque,2026-08-10 12:02:00
+2220,Aprovar Crédito,2026-08-10 13:08:00
+2220,Enviar para Entrega,2026-08-10 14:06:00
+2220,Emitir Nota Fiscal,2026-08-10 17:50:00
+2220,Pedido Entregue,2026-08-12 08:51:00
+2221,Criar Pedido,2026-08-22 10:43:00
+2221,Verificar Estoque,2026-08-22 11:38:00
+2221,Aprovar Crédito,2026-08-28 11:38:00
+2221,Emitir Nota Fiscal,2026-08-28 12:12:00
+2221,Enviar para Entrega,2026-08-28 13:44:00
+2221,Pedido Entregue,2026-08-29 10:49:00
+2222,Criar Pedido,2026-09-29 16:30:00
+2222,Verificar Estoque,2026-09-29 16:41:00
+2222,Aprovar Crédito,2026-09-29 18:32:00
+2222,Emitir Nota Fiscal,2026-09-29 20:06:00
+2222,Enviar para Entrega,2026-09-29 23:38:00
+2222,Pedido Entregue,2026-10-01 09:22:00
+2223,Criar Pedido,2026-09-22 10:04:00
+2223,Verificar Estoque,2026-09-22 10:23:00
+2223,Aprovar Crédito,2026-09-22 11:11:00
+2223,Aprovar Crédito,2026-09-23 05:35:00
+2223,Emitir Nota Fiscal,2026-09-23 07:34:00
+2223,Enviar para Entrega,2026-09-23 15:30:00
+2223,Pedido Entregue,2026-09-24 09:03:00
+2224,Criar Pedido,2026-09-02 10:59:00
+2224,Verificar Estoque,2026-09-02 12:01:00
+2224,Aprovar Crédito,2026-09-02 13:37:00
+2224,Emitir Nota Fiscal,2026-09-02 14:55:00
+2224,Enviar para Entrega,2026-09-02 16:32:00
+2224,Pedido Entregue,2026-09-03 10:01:00
+2225,Criar Pedido,2026-08-12 16:30:00
+2225,Verificar Estoque,2026-08-12 16:58:00
+2225,Aprovar Crédito,2026-08-21 16:58:00
+2225,Emitir Nota Fiscal,2026-08-21 17:59:00
+2225,Enviar para Entrega,2026-08-21 20:55:00
+2225,Pedido Entregue,2026-08-22 13:09:00
+2226,Criar Pedido,2026-09-04 14:32:00
+2226,Verificar Estoque,2026-09-04 15:50:00
+2226,Aprovar Crédito,2026-09-04 18:00:00
+2226,Emitir Nota Fiscal,2026-09-04 18:31:00
+2226,Enviar para Entrega,2026-09-04 22:14:00
+2226,Pedido Entregue,2026-09-05 09:45:00
+2227,Criar Pedido,2026-08-05 13:02:00
+2227,Verificar Estoque,2026-08-05 13:24:00
+2227,Aprovar Crédito,2026-08-05 16:13:00
+2227,Emitir Nota Fiscal,2026-08-05 16:50:00
+2227,Emitir Nota Fiscal,2026-08-05 19:18:00
+2227,Enviar para Entrega,2026-08-06 03:03:00
+2227,Pedido Entregue,2026-08-07 16:02:00
+2228,Criar Pedido,2026-08-23 16:26:00
+2228,Verificar Estoque,2026-08-23 16:47:00
+2228,Aprovar Crédito,2026-08-23 17:53:00
+2228,Aprovar Crédito,2026-08-24 17:51:00
+2228,Emitir Nota Fiscal,2026-08-24 20:10:00
+2228,Enviar para Entrega,2026-08-25 02:30:00
+2228,Pedido Entregue,2026-08-26 03:50:00
+2229,Criar Pedido,2026-09-24 08:32:00
+2229,Verificar Estoque,2026-09-24 09:03:00
+2229,Verificar Estoque,2026-09-24 12:40:00
+2229,Aprovar Crédito,2026-09-24 14:33:00
+2229,Emitir Nota Fiscal,2026-09-24 16:30:00
+2229,Enviar para Entrega,2026-09-24 18:25:00
+2229,Pedido Entregue,2026-09-26 09:21:00
+2230,Criar Pedido,2026-09-20 08:30:00
+2230,Aprovar Crédito,2026-09-20 10:06:00
+2230,Emitir Nota Fiscal,2026-09-20 11:03:00
+2230,Enviar para Entrega,2026-09-20 16:26:00
+2230,Pedido Entregue,2026-09-21 18:18:00
+2231,Criar Pedido,2026-09-10 08:12:00
+2231,Verificar Estoque,2026-09-10 09:09:00
+2231,Emitir Nota Fiscal,2026-09-10 10:18:00
+2231,Aprovar Crédito,2026-09-10 11:53:00
+2231,Enviar para Entrega,2026-09-10 17:15:00
+2231,Pedido Entregue,2026-09-11 07:00:00
+2232,Criar Pedido,2026-08-23 13:51:00
+2232,Verificar Estoque,2026-08-23 14:45:00
+2232,Aprovar Crédito,2026-08-23 17:30:00
+2232,Emitir Nota Fiscal,2026-08-23 18:47:00
+2232,Enviar para Entrega,2026-08-24 00:05:00
+2232,Pedido Entregue,2026-08-25 01:40:00
+2233,Criar Pedido,2026-09-23 09:52:00
+2233,Verificar Estoque,2026-09-23 10:11:00
+2233,Verificar Estoque,2026-09-23 18:46:00
+2233,Aprovar Crédito,2026-09-23 21:42:00
+2233,Emitir Nota Fiscal,2026-09-23 23:44:00
+2233,Enviar para Entrega,2026-09-24 05:26:00
+2233,Pedido Entregue,2026-09-24 22:24:00
+2234,Criar Pedido,2026-09-21 15:44:00
+2234,Verificar Estoque,2026-09-21 16:28:00
+2234,Aprovar Crédito,2026-09-21 17:25:00
+2234,Emitir Nota Fiscal,2026-09-21 18:46:00
+2234,Emitir Nota Fiscal,2026-09-21 19:22:00
+2234,Enviar para Entrega,2026-09-21 22:42:00
+2234,Pedido Entregue,2026-09-23 13:49:00
+2235,Criar Pedido,2026-08-14 10:18:00
+2235,Verificar Estoque,2026-08-14 11:18:00
+2235,Aprovar Crédito,2026-08-14 13:36:00
+2235,Emitir Nota Fiscal,2026-08-14 14:21:00
+2235,Pedido Cancelado pelo Cliente,2026-08-14 21:43:00
+2236,Criar Pedido,2026-09-14 16:58:00
+2236,Verificar Estoque,2026-09-14 17:51:00
+2236,Aprovar Crédito,2026-09-14 20:23:00
+2236,Emitir Nota Fiscal,2026-09-14 21:57:00
+2236,Emitir Nota Fiscal,2026-09-15 00:04:00
+2236,Enviar para Entrega,2026-09-15 07:46:00
+2236,Pedido Entregue,2026-09-16 08:40:00
+2237,Criar Pedido,2026-09-19 13:57:00
+2237,Verificar Estoque,2026-09-19 15:05:00
+2237,Aprovar Crédito,2026-09-19 16:01:00
+2237,Emitir Nota Fiscal,2026-09-19 17:33:00
+2237,Enviar para Entrega,2026-09-19 23:08:00
+2237,Pedido Entregue,2026-09-20 09:57:00
+2238,Criar Pedido,2026-09-10 15:49:00
+2238,Verificar Estoque,2026-09-10 17:02:00
+2238,Aprovar Crédito,2026-09-18 17:02:00
+2238,Emitir Nota Fiscal,2026-09-18 18:15:00
+2238,Enviar para Entrega,2026-09-19 00:08:00
+2238,Pedido Entregue,2026-09-19 22:39:00
+2239,Criar Pedido,2026-08-16 16:19:00
+2239,Verificar Estoque,2026-08-16 17:29:00
+2239,Aprovar Crédito,2026-08-16 19:44:00
+2239,Emitir Nota Fiscal,2026-08-16 22:04:00
+2239,Enviar para Entrega,2026-08-17 04:09:00
+2239,Pedido Entregue,2026-08-17 21:19:00
+2240,Criar Pedido,2026-09-21 15:21:00
+2240,Verificar Estoque,2026-09-21 16:27:00
+2241,Criar Pedido,2026-10-03 17:07:00
+2241,Verificar Estoque,2026-10-03 17:24:00
+2241,Aprovar Crédito,2026-10-12 17:24:00
+2241,Emitir Nota Fiscal,2026-10-12 18:43:00
+2241,Enviar para Entrega,2026-10-12 21:12:00
+2241,Pedido Entregue,2026-10-14 06:56:00
+2242,Criar Pedido,2026-08-24 11:20:00
+2242,Verificar Estoque,2026-08-24 12:12:00
+2242,Aprovar Crédito,2026-08-24 12:48:00
+2242,Emitir Nota Fiscal,2026-08-24 14:17:00
+2242,Emitir Nota Fiscal,2026-08-24 16:09:00
+2242,Enviar para Entrega,2026-08-24 20:25:00
+2242,Pedido Entregue,2026-08-25 23:01:00
+2243,Criar Pedido,2026-09-17 09:03:00
+2243,Verificar Estoque,2026-09-17 09:33:00
+2243,Pedido Cancelado pelo Cliente,2026-09-17 10:33:00
+2243,Criar Pedido,2026-09-17 13:53:00
+2243,Verificar Estoque,2026-09-17 14:23:00
+2243,Aprovar Crédito,2026-09-17 15:23:00
+2243,Emitir Nota Fiscal,2026-09-17 16:53:00
+2243,Enviar para Entrega,2026-09-17 18:53:00
+2243,Pedido Entregue,2026-09-18 14:53:00
+2244,Criar Pedido,2026-08-10 14:57:00
+2244,Verificar Estoque,2026-08-10 15:53:00
+2244,Verificar Estoque,2026-08-10 23:28:00
+2244,Aprovar Crédito,2026-08-11 01:23:00
+2244,Emitir Nota Fiscal,2026-08-11 02:50:00
+2244,Enviar para Entrega,2026-08-11 05:00:00
+2244,Pedido Entregue,2026-08-12 09:55:00
+2245,Criar Pedido,2026-08-05 14:02:00
+2245,Aprovar Crédito,2026-08-05 16:27:00
+2245,Emitir Nota Fiscal,2026-08-05 18:23:00
+2245,Enviar para Entrega,2026-08-05 20:49:00
+2245,Pedido Entregue,2026-08-07 00:18:00
+2246,Criar Pedido,2026-09-19 12:50:00
+2246,Verificar Estoque,2026-09-19 13:20:00
+2246,Pedido Cancelado pelo Cliente,2026-09-19 14:20:00
+2246,Criar Pedido,2026-09-19 17:40:00
+2246,Verificar Estoque,2026-09-19 18:10:00
+2246,Aprovar Crédito,2026-09-19 19:10:00
+2246,Emitir Nota Fiscal,2026-09-19 20:40:00
+2246,Enviar para Entrega,2026-09-19 22:40:00
+2246,Pedido Entregue,2026-09-20 18:40:00
+2247,Criar Pedido,2026-08-20 17:58:00
+2247,Verificar Estoque,2026-08-20 18:15:00
+2247,Aprovar Crédito,2026-08-20 21:01:00
+2248,Criar Pedido,2026-08-13 11:45:00
+2248,Verificar Estoque,2026-08-13 13:01:00
+2248,Aprovar Crédito,2026-08-22 13:01:00
+2248,Emitir Nota Fiscal,2026-08-22 14:09:00
+2248,Enviar para Entrega,2026-08-22 21:29:00
+2248,Pedido Entregue,2026-08-23 08:32:00
+2249,Criar Pedido,2026-08-05 11:02:00
+2249,Verificar Estoque,2026-08-05 11:29:00
+2249,Aprovar Crédito,2026-08-05 13:36:00
+2249,Emitir Nota Fiscal,2026-08-05 15:15:00
+2250,Criar Pedido,2026-08-16 09:38:00
+2250,Verificar Estoque,2026-08-16 10:05:00
+2250,Emitir Nota Fiscal,2026-08-16 12:40:00
+2250,Aprovar Crédito,2026-08-16 14:10:00
+2250,Enviar para Entrega,2026-08-16 16:23:00
+2250,Pedido Entregue,2026-08-17 17:15:00
+2251,Criar Pedido,2026-08-31 15:57:00
+2251,Verificar Estoque,2026-08-31 17:12:00
+2251,Aprovar Crédito,2026-08-31 19:54:00
+2251,Emitir Nota Fiscal,2026-08-31 21:23:00
+2252,Criar Pedido,2026-08-26 09:53:00
+2252,Verificar Estoque,2026-08-26 10:56:00
+2252,Aprovar Crédito,2026-08-26 11:47:00
+2252,Emitir Nota Fiscal,2026-08-26 14:09:00
+2252,Pedido Cancelado pelo Cliente,2026-08-26 16:15:00
+2253,Criar Pedido,2026-08-14 10:34:00
+2253,Verificar Estoque,2026-08-14 11:24:00
+2253,Aprovar Crédito,2026-08-14 12:27:00
+2253,Emitir Nota Fiscal,2026-08-14 14:39:00
+2253,Pedido Cancelado pelo Cliente,2026-08-14 17:16:00
+2254,Criar Pedido,2026-09-09 11:39:00
+2254,Verificar Estoque,2026-09-09 12:29:00
+2254,Aprovar Crédito,2026-09-09 13:00:00
+2254,Emitir Nota Fiscal,2026-09-09 14:33:00
+2254,Enviar para Entrega,2026-09-09 16:27:00
+2254,Pedido Entregue,2026-09-10 17:20:00
+2255,Criar Pedido,2026-09-27 15:18:00
+2255,Verificar Estoque,2026-09-27 16:20:00
+2255,Aprovar Crédito,2026-09-27 17:31:00
+2255,Aprovar Crédito,2026-09-28 16:59:00
+2255,Emitir Nota Fiscal,2026-09-28 19:15:00
+2255,Enviar para Entrega,2026-09-29 00:10:00
+2255,Pedido Entregue,2026-09-29 20:59:00
+2256,Criar Pedido,2026-08-22 08:58:00
+2256,Verificar Estoque,2026-08-22 10:16:00
+2256,Aprovar Crédito,2026-08-22 11:44:00
+2256,Emitir Nota Fiscal,2026-08-22 14:08:00
+2256,Enviar para Entrega,2026-08-22 17:40:00
+2256,Pedido Entregue,2026-08-23 13:47:00
+2257,Criar Pedido,2026-10-05 14:13:00
+2257,Verificar Estoque,2026-10-05 14:40:00
+2257,Aprovar Crédito,2026-10-05 15:37:00
+2257,Emitir Nota Fiscal,2026-10-05 17:39:00
+2257,Enviar para Entrega,2026-10-05 20:06:00
+2257,Pedido Entregue,2026-10-07 05:49:00
+2258,Criar Pedido,2026-09-02 17:40:00
+2258,Verificar Estoque,2026-09-02 18:46:00
+2258,Aprovar Crédito,2026-09-02 20:08:00
+2258,Emitir Nota Fiscal,2026-09-02 20:44:00
+2258,Enviar para Entrega,2026-09-03 01:38:00
+2258,Pedido Entregue,2026-09-04 13:56:00
+2259,Criar Pedido,2026-09-13 15:06:00
+2259,Verificar Estoque,2026-09-13 15:58:00
+2259,Verificar Estoque,2026-09-13 19:53:00
+2259,Aprovar Crédito,2026-09-13 22:12:00
+2259,Emitir Nota Fiscal,2026-09-13 22:52:00
+2259,Enviar para Entrega,2026-09-14 04:02:00
+2259,Pedido Entregue,2026-09-15 01:45:00
+2260,Criar Pedido,2026-08-09 16:05:00
+2260,Verificar Estoque,2026-08-09 16:32:00
+2260,Aprovar Crédito,2026-08-09 17:40:00
+2260,Emitir Nota Fiscal,2026-08-09 20:10:00
+2260,Enviar para Entrega,2026-08-09 22:54:00
+2260,Pedido Entregue,2026-08-10 16:18:00
+2261,Criar Pedido,2026-08-19 15:43:00
+2261,Verificar Estoque,2026-08-19 16:43:00
+2261,Aprovar Crédito,2026-08-19 18:17:00
+2261,Emitir Nota Fiscal,2026-08-19 20:14:00
+2261,Enviar para Entrega,2026-08-20 03:54:00
+2261,Pedido Entregue,2026-08-20 20:40:00
+2262,Criar Pedido,2026-09-13 17:54:00
+2262,Verificar Estoque,2026-09-13 19:03:00
+2262,Emitir Nota Fiscal,2026-09-13 21:05:00
+2262,Aprovar Crédito,2026-09-13 22:05:00
+2262,Enviar para Entrega,2026-09-14 00:44:00
+2262,Pedido Entregue,2026-09-14 11:35:00
+2263,Criar Pedido,2026-08-28 09:29:00
+2263,Verificar Estoque,2026-08-28 10:20:00
+2263,Aprovar Crédito,2026-09-01 10:20:00
+2263,Emitir Nota Fiscal,2026-09-01 12:11:00
+2263,Enviar para Entrega,2026-09-01 14:13:00
+2263,Pedido Entregue,2026-09-02 05:54:00
+2264,Criar Pedido,2026-08-23 17:49:00
+2264,Verificar Estoque,2026-08-23 19:09:00
+2264,Aprovar Crédito,2026-08-23 20:37:00
+2264,Emitir Nota Fiscal,2026-08-23 21:35:00
+2264,Emitir Nota Fiscal,2026-08-23 21:40:00
+2264,Enviar para Entrega,2026-08-24 00:10:00
+2264,Pedido Entregue,2026-08-25 13:20:00
+2265,Criar Pedido,2026-08-11 12:06:00
+2265,Verificar Estoque,2026-08-11 13:17:00
+2265,Aprovar Crédito,2026-08-21 13:17:00
+2265,Emitir Nota Fiscal,2026-08-21 15:08:00
+2265,Enviar para Entrega,2026-08-21 17:26:00
+2265,Pedido Entregue,2026-08-22 20:23:00
+2266,Criar Pedido,2026-10-07 10:58:00
+2266,Verificar Estoque,2026-10-07 11:38:00
+2266,Emitir Nota Fiscal,2026-10-07 12:58:00
+2266,Enviar para Entrega,2026-10-07 14:38:00
+2266,Aprovar Crédito,2026-10-07 16:38:00
+2266,Pedido Entregue,2026-10-08 15:58:00
+2267,Criar Pedido,2026-09-28 16:42:00
+2267,Verificar Estoque,2026-09-28 17:22:00
+2267,Emitir Nota Fiscal,2026-09-28 18:42:00
+2267,Enviar para Entrega,2026-09-28 20:22:00
+2267,Aprovar Crédito,2026-09-28 22:22:00
+2267,Pedido Entregue,2026-09-29 21:42:00
+2268,Criar Pedido,2026-09-05 08:39:00
+2268,Verificar Estoque,2026-09-05 08:51:00
+2268,Aprovar Crédito,2026-09-05 10:17:00
+2268,Emitir Nota Fiscal,2026-09-05 11:24:00
+2268,Enviar para Entrega,2026-09-05 13:21:00
+2268,Pedido Entregue,2026-09-06 21:43:00
+2269,Criar Pedido,2026-09-30 10:43:00
+2269,Verificar Estoque,2026-09-30 11:29:00
+2269,Aprovar Crédito,2026-09-30 14:00:00
+2269,Emitir Nota Fiscal,2026-09-30 15:47:00
+2269,Enviar para Entrega,2026-09-30 18:15:00
+2269,Pedido Entregue,2026-10-01 14:16:00
+2270,Criar Pedido,2026-08-25 16:07:00
+2270,Verificar Estoque,2026-08-25 16:18:00
+2270,Emitir Nota Fiscal,2026-08-25 18:39:00
+2270,Aprovar Crédito,2026-08-25 19:22:00
+2270,Enviar para Entrega,2026-08-25 21:38:00
+2270,Pedido Entregue,2026-08-26 10:12:00
+2271,Criar Pedido,2026-09-22 15:37:00
+2271,Verificar Estoque,2026-09-22 16:39:00
+2271,Aprovar Crédito,2026-09-22 17:19:00
+2271,Aprovar Crédito,2026-09-23 13:13:00
+2271,Emitir Nota Fiscal,2026-09-23 14:23:00
+2271,Enviar para Entrega,2026-09-23 20:00:00
+2271,Pedido Entregue,2026-09-24 13:03:00
+2272,Criar Pedido,2026-08-30 14:12:00
+2272,Verificar Estoque,2026-08-30 14:50:00
+2272,Aprovar Crédito,2026-08-30 16:45:00
+2272,Emitir Nota Fiscal,2026-08-30 18:12:00
+2272,Enviar para Entrega,2026-08-31 01:25:00
+2272,Pedido Entregue,2026-09-10 01:25:00
+2273,Criar Pedido,2026-09-23 12:17:00
+2273,Verificar Estoque,2026-09-23 12:40:00
+2273,Aprovar Crédito,2026-09-23 14:35:00
+2273,Emitir Nota Fiscal,2026-09-23 16:32:00
+2273,Enviar para Entrega,2026-09-23 21:21:00
+2273,Pedido Entregue,2026-09-25 02:19:00
+2274,Criar Pedido,2026-08-12 13:02:00
+2274,Verificar Estoque,2026-08-12 14:03:00
+2274,Aprovar Crédito,2026-08-12 17:00:00
+2274,Emitir Nota Fiscal,2026-08-12 18:56:00
+2274,Pedido Cancelado pelo Cliente,2026-08-13 10:09:00
+2275,Criar Pedido,2026-09-23 10:45:00
+2275,Verificar Estoque,2026-09-23 11:42:00
+2275,Aprovar Crédito,2026-09-23 12:34:00
+2275,Emitir Nota Fiscal,2026-09-23 13:12:00
+2275,Enviar para Entrega,2026-09-23 20:09:00
+2275,Pedido Entregue,2026-09-24 13:11:00
+2276,Criar Pedido,2026-09-17 11:40:00
+2276,Verificar Estoque,2026-09-17 12:49:00
+2276,Aprovar Crédito,2026-09-17 13:59:00
+2276,Emitir Nota Fiscal,2026-09-17 15:43:00
+2276,Enviar para Entrega,2026-09-17 19:02:00
+2276,Pedido Entregue,2026-09-19 02:34:00
+2277,Criar Pedido,2026-09-20 11:28:00
+2277,Verificar Estoque,2026-09-20 12:08:00
+2277,Verificar Estoque,2026-09-23 00:05:00
+2277,Pedido Cancelado pelo Cliente,2026-09-23 01:45:00
+2278,Criar Pedido,2026-08-26 16:40:00
+2278,Verificar Estoque,2026-08-26 17:30:00
+2278,Emitir Nota Fiscal,2026-08-26 19:38:00
+2278,Aprovar Crédito,2026-08-26 21:19:00
+2278,Enviar para Entrega,2026-08-27 03:00:00
+2278,Pedido Entregue,2026-08-28 11:40:00
+2279,Criar Pedido,2026-09-04 09:20:00
+2279,Verificar Estoque,2026-09-04 09:34:00
+2279,Aprovar Crédito,2026-09-04 12:13:00
+2279,Emitir Nota Fiscal,2026-09-04 13:59:00
+2279,Enviar para Entrega,2026-09-04 17:49:00
+2279,Pedido Entregue,2026-09-06 00:38:00
+2280,Criar Pedido,2026-08-29 16:18:00
+2280,Verificar Estoque,2026-08-29 17:23:00
+2280,Aprovar Crédito,2026-09-06 17:23:00
+2280,Emitir Nota Fiscal,2026-09-06 19:29:00
+2280,Enviar para Entrega,2026-09-06 22:30:00
+2280,Pedido Entregue,2026-09-07 20:15:00
+2281,Criar Pedido,2026-10-02 14:34:00
+2281,Verificar Estoque,2026-10-02 15:02:00
+2281,Verificar Estoque,2026-10-02 17:05:00
+2281,Aprovar Crédito,2026-10-02 19:23:00
+2281,Emitir Nota Fiscal,2026-10-02 20:00:00
+2281,Enviar para Entrega,2026-10-03 02:22:00
+2281,Pedido Entregue,2026-10-04 14:12:00
+2282,Criar Pedido,2026-08-06 13:18:00
+2282,Verificar Estoque,2026-08-06 14:04:00
+2282,Aprovar Crédito,2026-08-06 14:37:00
+2282,Emitir Nota Fiscal,2026-08-06 16:22:00
+2282,Enviar para Entrega,2026-08-06 21:10:00
+2282,Pedido Entregue,2026-08-17 21:10:00
+2283,Criar Pedido,2026-09-18 08:41:00
+2283,Verificar Estoque,2026-09-18 09:35:00
+2283,Aprovar Crédito,2026-09-18 12:07:00
+2283,Emitir Nota Fiscal,2026-09-18 13:11:00
+2283,Enviar para Entrega,2026-09-18 16:47:00
+2283,Pedido Entregue,2026-09-26 16:47:00
+2284,Criar Pedido,2026-09-10 14:16:00
+2284,Verificar Estoque,2026-09-10 14:35:00
+2284,Aprovar Crédito,2026-09-10 17:19:00
+2284,Emitir Nota Fiscal,2026-09-10 19:08:00
+2284,Enviar para Entrega,2026-09-10 23:00:00
+2284,Pedido Entregue,2026-09-11 16:12:00
+2285,Criar Pedido,2026-10-07 10:18:00
+2285,Verificar Estoque,2026-10-07 10:48:00
+2285,Pedido Cancelado pelo Cliente,2026-10-07 11:48:00
+2285,Criar Pedido,2026-10-07 15:08:00
+2285,Verificar Estoque,2026-10-07 15:38:00
+2285,Aprovar Crédito,2026-10-07 16:38:00
+2285,Emitir Nota Fiscal,2026-10-07 18:08:00
+2285,Enviar para Entrega,2026-10-07 20:08:00
+2285,Pedido Entregue,2026-10-08 16:08:00
+2286,Criar Pedido,2026-09-01 10:44:00
+2286,Verificar Estoque,2026-09-01 11:24:00
+2286,Verificar Estoque,2026-09-03 21:29:00
+2286,Pedido Cancelado pelo Cliente,2026-09-03 23:09:00
+2287,Criar Pedido,2026-09-27 08:44:00
+2287,Verificar Estoque,2026-09-27 09:45:00
+2287,Aprovar Crédito,2026-09-27 10:41:00
+2287,Emitir Nota Fiscal,2026-09-27 12:44:00
+2287,Enviar para Entrega,2026-09-27 19:24:00
+2287,Pedido Entregue,2026-09-28 12:24:00
+2288,Criar Pedido,2026-09-16 13:35:00
+2288,Verificar Estoque,2026-09-16 14:18:00
+2288,Aprovar Crédito,2026-09-16 14:50:00
+2288,Emitir Nota Fiscal,2026-09-16 16:57:00
+2288,Enviar para Entrega,2026-09-16 21:46:00
+2288,Pedido Entregue,2026-09-17 13:19:00
+2289,Criar Pedido,2026-09-16 12:09:00
+2289,Verificar Estoque,2026-09-16 12:49:00
+2289,Verificar Estoque,2026-09-18 18:21:00
+2289,Pedido Cancelado pelo Cliente,2026-09-18 20:01:00
+2290,Criar Pedido,2026-09-03 09:39:00
+2290,Verificar Estoque,2026-09-03 10:19:00
+2290,Verificar Estoque,2026-09-04 21:52:00
+2290,Pedido Cancelado pelo Cliente,2026-09-04 23:32:00
+2291,Criar Pedido,2026-09-24 15:30:00
+2291,Verificar Estoque,2026-09-24 16:19:00
+2291,Aprovar Crédito,2026-09-24 19:16:00
+2291,Emitir Nota Fiscal,2026-09-24 21:17:00
+2291,Emitir Nota Fiscal,2026-09-25 00:33:00
+2291,Enviar para Entrega,2026-09-25 07:30:00
+2291,Pedido Entregue,2026-09-25 18:44:00
+2292,Criar Pedido,2026-08-26 14:28:00
+2292,Verificar Estoque,2026-08-26 14:51:00
+2292,Aprovar Crédito,2026-08-26 17:20:00
+2292,Emitir Nota Fiscal,2026-08-26 19:30:00
+2292,Enviar para Entrega,2026-08-27 01:26:00
+2292,Pedido Entregue,2026-08-28 14:19:00
+2293,Criar Pedido,2026-09-11 12:22:00
+2293,Verificar Estoque,2026-09-11 13:03:00
+2293,Verificar Estoque,2026-09-11 20:50:00
+2293,Aprovar Crédito,2026-09-11 23:01:00
+2293,Emitir Nota Fiscal,2026-09-12 01:14:00
+2293,Enviar para Entrega,2026-09-12 03:53:00
+2293,Pedido Entregue,2026-09-13 11:18:00
+2294,Criar Pedido,2026-08-19 16:16:00
+2294,Verificar Estoque,2026-08-19 17:30:00
+2294,Aprovar Crédito,2026-08-19 18:12:00
+2294,Emitir Nota Fiscal,2026-08-19 19:47:00
+2294,Enviar para Entrega,2026-08-20 01:05:00
+2294,Pedido Entregue,2026-08-20 11:17:00
+2295,Criar Pedido,2026-09-27 12:12:00
+2295,Verificar Estoque,2026-09-27 13:07:00
+2295,Aprovar Crédito,2026-09-27 13:39:00
+2295,Emitir Nota Fiscal,2026-09-27 15:54:00
+2295,Enviar para Entrega,2026-09-27 19:30:00
+2295,Pedido Entregue,2026-09-29 04:40:00
+2296,Criar Pedido,2026-08-19 09:01:00
+2296,Verificar Estoque,2026-08-19 09:24:00
+2296,Aprovar Crédito,2026-08-19 11:12:00
+2296,Emitir Nota Fiscal,2026-08-19 11:58:00
+2296,Enviar para Entrega,2026-08-19 19:41:00
+2296,Pedido Entregue,2026-08-21 05:49:00
+2297,Criar Pedido,2026-09-28 17:25:00
+2297,Verificar Estoque,2026-09-28 18:18:00
+2297,Emitir Nota Fiscal,2026-09-28 21:05:00
+2297,Aprovar Crédito,2026-09-28 23:15:00
+2297,Enviar para Entrega,2026-09-29 00:47:00
+2297,Pedido Entregue,2026-09-30 00:42:00
+2298,Criar Pedido,2026-09-18 14:49:00
+2298,Verificar Estoque,2026-09-18 15:57:00
+2298,Aprovar Crédito,2026-09-18 18:14:00
+2298,Emitir Nota Fiscal,2026-09-18 18:51:00
+2298,Enviar para Entrega,2026-09-19 02:38:00
+2298,Pedido Entregue,2026-09-19 20:10:00
+2299,Criar Pedido,2026-09-15 15:05:00
+2299,Verificar Estoque,2026-09-15 16:05:00
+2299,Aprovar Crédito,2026-09-15 16:41:00
+2299,Emitir Nota Fiscal,2026-09-15 17:56:00
+2299,Enviar para Entrega,2026-09-15 23:04:00
+2299,Pedido Entregue,2026-09-17 14:15:00
+2300,Criar Pedido,2026-09-10 17:28:00
+2300,Verificar Estoque,2026-09-10 18:15:00
+2300,Aprovar Crédito,2026-09-17 18:15:00
+2300,Emitir Nota Fiscal,2026-09-17 18:53:00
+2300,Enviar para Entrega,2026-09-17 21:34:00
+2300,Pedido Entregue,2026-09-18 14:27:00
