@@ -1,0 +1,16 @@
+﻿,caminho,pedidos,%
+V1,Criar Pedido → Verificar Estoque → Aprovar Crédito → Emitir Nota Fiscal → Enviar para Entrega → Pedido Entregue,125,41.7
+V2,Criar Pedido → Verificar Estoque → Verificar Estoque → Aprovar Crédito → Emitir Nota Fiscal → Enviar para Entrega → Pedido Entregue,26,8.7
+V3,Criar Pedido → Verificar Estoque → Aprovar Crédito → Emitir Nota Fiscal → Emitir Nota Fiscal → Enviar para Entrega → Pedido Entregue,19,6.3
+V4,Criar Pedido → Verificar Estoque → Emitir Nota Fiscal → Aprovar Crédito → Enviar para Entrega → Pedido Entregue,19,6.3
+V5,Criar Pedido → Verificar Estoque → Verificar Estoque → Pedido Cancelado pelo Cliente,16,5.3
+V6,Criar Pedido → Verificar Estoque → Aprovar Crédito → Emitir Nota Fiscal → Pedido Cancelado pelo Cliente,15,5.0
+V7,Criar Pedido → Verificar Estoque → Aprovar Crédito → Aprovar Crédito → Emitir Nota Fiscal → Enviar para Entrega → Pedido Entregue,15,5.0
+V8,Criar Pedido → Verificar Estoque → Aprovar Crédito → Enviar para Entrega → Emitir Nota Fiscal → Pedido Entregue,12,4.0
+V9,Criar Pedido → Verificar Estoque → Pedido Cancelado pelo Cliente → Criar Pedido → Verificar Estoque → Aprovar Crédito → Emitir Nota Fiscal → Enviar para Entrega → Pedido Entregue,12,4.0
+V10,Criar Pedido → Aprovar Crédito → Emitir Nota Fiscal → Enviar para Entrega → Pedido Entregue,10,3.3
+V11,Criar Pedido → Verificar Estoque → Emitir Nota Fiscal → Enviar para Entrega → Aprovar Crédito → Pedido Entregue,7,2.3
+V12,Criar Pedido → Verificar Estoque → Aprovar Crédito → Emitir Nota Fiscal → Preparar para Envio → Enviar para Entrega → Pedido Entregue,7,2.3
+V13,Criar Pedido → Verificar Estoque → Aprovar Crédito → Emitir Nota Fiscal,6,2.0
+V14,Criar Pedido → Verificar Estoque,6,2.0
+V15,Criar Pedido → Verificar Estoque → Aprovar Crédito,5,1.7
